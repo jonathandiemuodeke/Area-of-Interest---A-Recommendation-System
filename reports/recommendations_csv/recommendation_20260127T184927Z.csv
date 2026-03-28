@@ -1,0 +1,86 @@
+title,authors,categories,abstract,score
+A Weighted U Statistic for Genetic Association Analyses of Sequencing Data,"Changshuai Wei, Ming Li, Zihuai He, Olga Vsevolozhskaya, Daniel J. Schaid, and Qing Lu",stat.ME cs.AI cs.LG q-bio.QM,"With advancements in next generation sequencing technology, a massive amount of sequencing data are generated, offering a great opportunity to comprehensively investigate the role of rare variants in the genetic etiology of complex diseases. Nevertheless, this poses a great challenge for the statistical analysis of high-dimensional sequencing data. The association analyses based on traditional statistical methods suffer substantial power loss because of the low frequency of genetic variants and the extremely high dimensionality of the data. We developed a weighted U statistic, referred to as WU-seq, for the high-dimensional association analysis of sequencing data. Based on a non-parametric U statistic, WU-SEQ makes no assumption of the underlying disease model and phenotype distribution, and can be applied to a variety of phenotypes. Through simulation studies and an empirical study, we showed that WU-SEQ outperformed a commonly used SKAT method when the underlying assumptions were violated (e.g., the phenotype followed a heavy-tailed distribution). Even when the assumptions were satisfied, WU-SEQ still attained comparable performance to SKAT. Finally, we applied WU-seq to sequencing data from the Dallas Heart Study (DHS), and detected an association between ANGPTL 4 and very low density lipoprotein cholesterol.",0.399644136428833
+Trees Assembling Mann Whitney Approach for Detecting Genome-wide Joint Association among Low Marginal Effect loci,"Changshuai Wei, Daniel J. Schaid, Qing Lu",q-bio.QM cs.AI cs.LG stat.CO stat.ML,"Common complex diseases are likely influenced by the interplay of hundreds, or even thousands, of genetic variants. Converging evidence shows that genetic variants with low marginal effects (LME) play an important role in disease development. Despite their potential significance, discovering LME genetic variants and assessing their joint association on high dimensional data (e.g., genome wide association studies) remain a great challenge. To facilitate joint association analysis among a large ensemble of LME genetic variants, we proposed a computationally efficient and powerful approach, which we call Trees Assembling Mann whitney (TAMW). Through simulation studies and an empirical data application, we found that TAMW outperformed multifactor dimensionality reduction (MDR) and the likelihood ratio based Mann whitney approach (LRMW) when the underlying complex disease involves multiple LME loci and their interactions. For instance, in a simulation with 20 interacting LME loci, TAMW attained a higher power (power=0.931) than both MDR (power=0.599) and LRMW (power=0.704). In an empirical study of 29 known Crohn's disease (CD) loci, TAMW also identified a stronger joint association with CD than those detected by MDR and LRMW. Finally, we applied TAMW to Wellcome Trust CD GWAS to conduct a genome wide analysis. The analysis of 459K single nucleotide polymorphisms was completed in 40 hours using parallel computing, and revealed a joint association predisposing to CD (p-value=2.763e-19). Further analysis of the newly discovered association suggested that 13 genes, such as ATG16L1 and LACC1, may play an important role in CD pathophysiological and etiological processes.",0.3939202129840851
+"Multiple instance learning for sequence data with across bag
+  dependencies","Manel Zoghlami, Sabeur Aridhi, Mondher Maddouri, Engelbert Mephu
+  Nguifo",cs.LG,"  In Multiple Instance Learning (MIL) problem for sequence data, the instances
+inside the bags are sequences. In some real world applications such as
+bioinformatics, comparing a random couple of sequences makes no sense. In fact,
+each instance may have structural and/or functional relations with instances of
+other bags. Thus, the classification task should take into account this across
+bag relation. In this work, we present two novel MIL approaches for sequence
+data classification named ABClass and ABSim. ABClass extracts motifs from
+related instances and use them to encode sequences. A discriminative classifier
+is then applied to compute a partial classification result for each set of
+related sequences. ABSim uses a similarity measure to discriminate the related
+instances and to compute a scores matrix. For both approaches, an aggregation
+method is applied in order to generate the final classification result. We
+applied both approaches to solve the problem of bacterial Ionizing Radiation
+Resistance prediction. The experimental results of the presented approaches are
+satisfactory.
+",0.36839282512664795
+A Generalized Similarity U Test for Multivariate Analysis of Sequencing Data,Changshuai Wei and Qing Lu,stat.ME cs.AI cs.LG,"Sequencing-based studies are emerging as a major tool for genetic association studies of complex diseases. These studies pose great challenges to the traditional statistical methods (e.g., single-locus analyses based on regression methods) because of the high-dimensionality of data and the low frequency of genetic variants. In addition, there is a great interest in biology and epidemiology to identify genetic risk factors contributed to multiple disease phenotypes. The multiple phenotypes can often follow different distributions, which violates the assumptions of most current methods. In this paper, we propose a generalized similarity U test, referred to as GSU. GSU is a similarity-based test and can handle high-dimensional genotypes and phenotypes. We studied the theoretical properties of GSU, and provided the efficient p-value calculation for association test as well as the sample size and power calculation for the study design. Through simulation, we found that GSU had advantages over existing methods in terms of power and robustness to phenotype distributions. Finally, we used GSU to perform a multivariate analysis of sequencing data in the Dallas Heart Study and identified a joint association of 4 genes with 5 metabolic related phenotypes.",0.368379145860672
+"Sequence Graph Transform (SGT): A Feature Embedding Function for
+  Sequence Data Mining","Chitta Ranjan, Samaneh Ebrahimi and Kamran Paynabar",stat.ML cs.LG,"  Sequence feature embedding is a challenging task due to the unstructuredness
+of sequence, i.e., arbitrary strings of arbitrary length. Existing methods are
+efficient in extracting short-term dependencies but typically suffer from
+computation issues for the long-term. Sequence Graph Transform (SGT), a feature
+embedding function, that can extract a varying amount of short- to long-term
+dependencies without increasing the computation is proposed. SGT's properties
+are analytically proved for interpretation under normal and uniform
+distribution assumptions. SGT features yield significantly superior results in
+sequence clustering and classification with higher accuracy and lower
+computation as compared to the existing methods, including the state-of-the-art
+sequence/string Kernels and LSTM.
+",0.36731070280075073
+"LeoTask: a fast, flexible and reliable framework for computational
+  research","Changwang Zhang, Shi Zhou, and Benjamin M. Chain",cs.SE cs.AI cs.DC cs.PL,"  LeoTask is a Java library for computation-intensive and time-consuming
+research tasks. It automatically executes tasks in parallel on multiple CPU
+cores on a computing facility. It uses a configuration file to enable automatic
+exploration of parameter space and flexible aggregation of results, and
+therefore allows researchers to focus on programming the key logic of a
+computing task. It also supports reliable recovery from interruptions, dynamic
+and cloneable networks, and integration with the plotting software Gnuplot.
+",0.36317509412765503
+Formal Concept Analysis for Knowledge Discovery from Biological Data,Khalid Raza,cs.AI cs.CE q-bio.GN,"  Due to rapid advancement in high-throughput techniques, such as microarrays
+and next generation sequencing technologies, biological data are increasing
+exponentially. The current challenge in computational biology and
+bioinformatics research is how to analyze these huge raw biological data to
+extract biologically meaningful knowledge. This review paper presents the
+applications of formal concept analysis for the analysis and knowledge
+discovery from biological data, including gene expression discretization, gene
+co-expression mining, gene expression clustering, finding genes in gene
+regulatory networks, enzyme/protein classifications, binding site
+classifications, and so on. It also presents a list of FCA-based software tools
+applied in biological domain and covers the challenges faced so far.
+",0.36050549149513245
+"Contextualizing Geometric Data Analysis and Related Data Analytics: A
+  Virtual Microscope for Big Data Analytics",Fionn Murtagh and Mohsen Farid,cs.AI cs.CY,"  The relevance and importance of contextualizing data analytics is described.
+Qualitative characteristics might form the context of quantitative analysis.
+Topics that are at issue include: contrast, baselining, secondary data sources,
+supplementary data sources, dynamic and heterogeneous data. In geometric data
+analysis, especially with the Correspondence Analysis platform, various case
+studies are both experimented with, and are reviewed. In such aspects as
+paradigms followed, and technical implementation, implicitly and explicitly, an
+important point made is the major relevance of such work for both burgeoning
+analytical needs and for new analytical areas including Big Data analytics, and
+so on. For the general reader, it is aimed to display and describe, first of
+all, the analytical outcomes that are subject to analysis here, and then
+proceed to detail the more quantitative outcomes that fully support the
+analytics carried out.
+",0.350614070892334
+A weighted U statistic for association analysis considering genetic heterogeneity,"Changshuai Wei, Robert C. Elston and Qing Lu",stat.ME cs.AI cs.LG,"Converging evidence suggests that common complex diseases with the same or similar clinical manifestations could have different underlying genetic etiologies. While current research interests have shifted toward uncovering rare variants and structural variations predisposing to human diseases, the impact of heterogeneity in genetic studies of complex diseases has been largely overlooked. Most of the existing statistical methods assume the disease under investigation has a homogeneous genetic effect and could, therefore, have low power if the disease undergoes heterogeneous pathophysiological and etiological processes. In this paper, we propose a heterogeneity weighted U (HWU) method for association analyses considering genetic heterogeneity. HWU can be applied to various types of phenotypes (e.g., binary and continuous) and is computationally effcient for high- dimensional genetic data. Through simulations, we showed the advantage of HWU when the underlying genetic etiology of a disease was heterogeneous, as well as the robustness of HWU against different model assumptions (e.g., phenotype distributions). Using HWU, we conducted a genome-wide analysis of nicotine dependence from the Study of Addiction: Genetics and Environments (SAGE) dataset. The genome-wide analysis of nearly one million genetic markers took 7 hours, identifying heterogeneous effects of two new genes (i.e., CYP3A5 and IKBKB) on nicotine dependence.",0.3464622497558594
+"Analysis of Microarray Data using Artificial Intelligence Based
+  Techniques",Khalid Raza,cs.AI cs.CE q-bio.GN,"  Microarray is one of the essential technologies used by the biologist to
+measure genome-wide expression levels of genes in a particular organism under
+some particular conditions or stimuli. As microarrays technologies have become
+more prevalent, the challenges of analyzing these data for getting better
+insight about biological processes have essentially increased. Due to
+availability of artificial intelligence based sophisticated computational
+techniques, such as artificial neural networks, fuzzy logic, genetic
+algorithms, and many other nature-inspired algorithms, it is possible to
+analyse microarray gene expression data in more better way. Here, we reviewed
+artificial intelligence based techniques for the analysis of microarray gene
+expression data. Further, challenges in the field and future work direction
+have also been suggested.
+",0.3409610390663147

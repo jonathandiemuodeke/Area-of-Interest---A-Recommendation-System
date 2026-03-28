@@ -1,0 +1,152 @@
+title,authors,categories,abstract,score
+Protein-Ligand Scoring with Convolutional Neural Networks,"Matthew Ragoza (1), Joshua Hochuli (1), Elisa Idrobo (2), Jocelyn
+  Sunseri (1) and David Ryan Koes (1) ((1) University of Pittsburgh, (2) The
+  College of New Jersey)",stat.ML cs.LG q-bio.BM,"  Computational approaches to drug discovery can reduce the time and cost
+associated with experimental assays and enable the screening of novel
+chemotypes. Structure-based drug design methods rely on scoring functions to
+rank and predict binding affinities and poses. The ever-expanding amount of
+protein-ligand binding and structural data enables the use of deep machine
+learning techniques for protein-ligand scoring.
+  We describe convolutional neural network (CNN) scoring functions that take as
+input a comprehensive 3D representation of a protein-ligand interaction. A CNN
+scoring function automatically learns the key features of protein-ligand
+interactions that correlate with binding. We train and optimize our CNN scoring
+functions to discriminate between correct and incorrect binding poses and known
+binders and non-binders. We find that our CNN scoring function outperforms the
+AutoDock Vina scoring function when ranking poses both for pose prediction and
+virtual screening.
+",0.43668317794799805
+Discovering containment: from infants to machines,"Shimon Ullman, Nimrod Dorfman, Daniel Harari",q-bio.NC cs.CV cs.LG,"  Current artificial learning systems can recognize thousands of visual
+categories, or play Go at a champion""s level, but cannot explain infants
+learning, in particular the ability to learn complex concepts without guidance,
+in a specific order. A notable example is the category of 'containers' and the
+notion of containment, one of the earliest spatial relations to be learned,
+starting already at 2.5 months, and preceding other common relations (e.g.,
+support). Such spontaneous unsupervised learning stands in contrast with
+current highly successful computational models, which learn in a supervised
+manner, that is, by using large data sets of labeled examples. How can
+meaningful concepts be learned without guidance, and what determines the
+trajectory of infant learning, making some notions appear consistently earlier
+than others?
+",0.4022843837738037
+Learning with hidden variables,Yasser Roudi and Graham Taylor,q-bio.NC cond-mat.dis-nn cs.LG cs.NE stat.ML,"  Learning and inferring features that generate sensory input is a task
+continuously performed by cortex. In recent years, novel algorithms and
+learning rules have been proposed that allow neural network models to learn
+such features from natural images, written text, audio signals, etc. These
+networks usually involve deep architectures with many layers of hidden neurons.
+Here we review recent advancements in this area emphasizing, amongst other
+things, the processing of dynamical inputs by networks with hidden nodes and
+the role of single neuron models. These points and the questions they arise can
+provide conceptual advancements in understanding of learning in the cortex and
+the relationship between machine learning approaches to learning with hidden
+nodes and those in cortical circuits.
+",0.37719887495040894
+Discriminative Embeddings of Latent Variable Models for Structured Data,"Hanjun Dai, Bo Dai, Le Song",cs.LG,"  Kernel classifiers and regressors designed for structured data, such as
+sequences, trees and graphs, have significantly advanced a number of
+interdisciplinary areas such as computational biology and drug design.
+Typically, kernels are designed beforehand for a data type which either exploit
+statistics of the structures or make use of probabilistic generative models,
+and then a discriminative classifier is learned based on the kernels via convex
+optimization. However, such an elegant two-stage approach also limited kernel
+methods from scaling up to millions of data points, and exploiting
+discriminative information to learn feature representations.
+  We propose, structure2vec, an effective and scalable approach for structured
+data representation based on the idea of embedding latent variable models into
+feature spaces, and learning such feature spaces using discriminative
+information. Interestingly, structure2vec extracts features by performing a
+sequence of function mappings in a way similar to graphical model inference
+procedures, such as mean field and belief propagation. In applications
+involving millions of data points, we showed that structure2vec runs 2 times
+faster, produces models which are $10,000$ times smaller, while at the same
+time achieving the state-of-the-art predictive performance.
+",0.3642086088657379
+A Discovery Algorithm for Directed Cyclic Graphs,Thomas S. Richardson,cs.AI,"  Directed acyclic graphs have been used fruitfully to represent causal
+strucures (Pearl 1988). However, in the social sciences and elsewhere models
+are often used which correspond both causally and statistically to directed
+graphs with directed cycles (Spirtes 1995). Pearl (1993) discussed predicting
+the effects of intervention in models of this kind, so-called linear
+non-recursive structural equation models. This raises the question of whether
+it is possible to make inferences about causal structure with cycles, form
+sample data. In particular do there exist general, informative, feasible and
+reliable precedures for inferring causal structure from conditional
+independence relations among variables in a sample generated by an unknown
+causal structure? In this paper I present a discovery algorithm that is correct
+in the large sample limit, given commonly (but often implicitly) made plausible
+assumptions, and which provides information about the existence or
+non-existence of causal pathways from one variable to another. The algorithm is
+polynomial on sparse graphs.
+",0.3627728819847107
+"A Supervised Goal Directed Algorithm in Economical Choice Behaviour: An
+  Actor-Critic Approach",Keyvan Yahya,cs.GT cs.AI cs.LG,"  This paper aims to find an algorithmic structure that affords to predict and
+explain economical choice behaviour particularly under uncertainty(random
+policies) by manipulating the prevalent Actor-Critic learning method to comply
+with the requirements we have been entrusted ever since the field of
+neuroeconomics dawned on us. Whilst skimming some basics of neuroeconomics that
+seem relevant to our discussion, we will try to outline some of the important
+works which have so far been done to simulate choice making processes.
+Concerning neurological findings that suggest the existence of two specific
+functions that are executed through Basal Ganglia all the way up to sub-
+cortical areas, namely 'rewards' and 'beliefs', we will offer a modified
+version of actor/critic algorithm to shed a light on the relation between these
+functions and most importantly resolve what is referred to as a challenge for
+actor-critic algorithms, that is, the lack of inheritance or hierarchy which
+avoids the system being evolved in continuous time tasks whence the convergence
+might not be emerged.
+",0.3490239977836609
+Superintelligence cannot be contained: Lessons from Computability Theory,"Manuel Alfonseca, Manuel Cebrian, Antonio Fernandez Anta, Lorenzo
+  Coviello, Andres Abeliuk, Iyad Rahwan",cs.CY cs.AI,"  Superintelligence is a hypothetical agent that possesses intelligence far
+surpassing that of the brightest and most gifted human minds. In light of
+recent advances in machine intelligence, a number of scientists, philosophers
+and technologists have revived the discussion about the potential catastrophic
+risks entailed by such an entity. In this article, we trace the origins and
+development of the neo-fear of superintelligence, and some of the major
+proposals for its containment. We argue that such containment is, in principle,
+impossible, due to fundamental limits inherent to computing itself. Assuming
+that a superintelligence will contain a program that includes all the programs
+that can be executed by a universal Turing machine on input potentially as
+complex as the state of the world, strict containment requires simulations of
+such a program, something theoretically (and practically) infeasible.
+",0.3357146382331848
+An electronic-game framework for evaluating coevolutionary algorithms,"Karine da Silva Miras de Ara\'ujo, Fabr\'icio Olivetti de Fran\c{c}a",cs.NE cs.AI,"One of the common artificial intelligence applications in electronic games consists of making an artificial agent learn how to execute some determined task successfully in a game environment. One way to perform this task is through machine learning algorithms capable of learning the sequence of actions required to win in a given game environment. There are several supervised learning techniques able to learn the correct answer for a problem through examples. However, when learning how to play electronic games, the correct answer might only be known by the end of the game, after all the actions were already taken. Thus, not being possible to measure the accuracy of each individual action to be taken at each time step. A way for dealing with this problem is through Neuroevolution, a method which trains Artificial Neural Networks using evolutionary algorithms. In this article, we introduce a framework for testing optimization algorithms with artificial agent controllers in electronic games, called EvoMan, which is inspired in the action-platformer game Mega Man II. The environment can be configured to run in different experiment modes, as single evolution, coevolution and others. To demonstrate some challenges regarding the proposed platform, as initial experiments we applied Neuroevolution using Genetic Algorithms and the NEAT algorithm, in the context of competitively coevolving two distinct agents in this game.",0.333176851272583
+Symbol Emergence in Robotics: A Survey,"Tadahiro Taniguchi, Takayuki Nagai, Tomoaki Nakamura, Naoto Iwahashi,
+  Tetsuya Ogata, and Hideki Asoh",cs.AI cs.CL cs.CV cs.RO,"  Humans can learn the use of language through physical interaction with their
+environment and semiotic communication with other people. It is very important
+to obtain a computational understanding of how humans can form a symbol system
+and obtain semiotic skills through their autonomous mental development.
+Recently, many studies have been conducted on the construction of robotic
+systems and machine-learning methods that can learn the use of language through
+embodied multimodal interaction with their environment and other systems.
+Understanding human social interactions and developing a robot that can
+smoothly communicate with human users in the long term, requires an
+understanding of the dynamics of symbol systems and is crucially important. The
+embodied cognition and social interaction of participants gradually change a
+symbol system in a constructive manner. In this paper, we introduce a field of
+research called symbol emergence in robotics (SER). SER is a constructive
+approach towards an emergent symbol system. The emergent symbol system is
+socially self-organized through both semiotic communications and physical
+interactions with autonomous cognitive developmental agents, i.e., humans and
+developmental robots. Specifically, we describe some state-of-art research
+topics concerning SER, e.g., multimodal categorization, word discovery, and a
+double articulation analysis, that enable a robot to obtain words and their
+embodied meanings from raw sensory--motor information, including visual
+information, haptic information, auditory information, and acoustic speech
+signals, in a totally unsupervised manner. Finally, we suggest future
+directions of research in SER.
+",0.3325139880180359
+Fast Kronecker product kernel methods via generalized vec trick,"Antti Airola, Tapio Pahikkala",stat.ML cs.LG,"  Kronecker product kernel provides the standard approach in the kernel methods
+literature for learning from graph data, where edges are labeled and both start
+and end vertices have their own feature representations. The methods allow
+generalization to such new edges, whose start and end vertices do not appear in
+the training data, a setting known as zero-shot or zero-data learning. Such a
+setting occurs in numerous applications, including drug-target interaction
+prediction, collaborative filtering and information retrieval. Efficient
+training algorithms based on the so-called vec trick, that makes use of the
+special structure of the Kronecker product, are known for the case where the
+training data is a complete bipartite graph. In this work we generalize these
+results to non-complete training graphs. This allows us to derive a general
+framework for training Kronecker product kernel methods, as specific examples
+we implement Kronecker ridge regression and support vector machine algorithms.
+Experimental results demonstrate that the proposed approach leads to accurate
+models, while allowing order of magnitude improvements in training and
+prediction time.
+",0.33009493350982666

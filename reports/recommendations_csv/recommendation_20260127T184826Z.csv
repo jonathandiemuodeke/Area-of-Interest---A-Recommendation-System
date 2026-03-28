@@ -1,0 +1,147 @@
+title,authors,categories,abstract,score
+Formal Concept Analysis for Knowledge Discovery from Biological Data,Khalid Raza,cs.AI cs.CE q-bio.GN,"  Due to rapid advancement in high-throughput techniques, such as microarrays
+and next generation sequencing technologies, biological data are increasing
+exponentially. The current challenge in computational biology and
+bioinformatics research is how to analyze these huge raw biological data to
+extract biologically meaningful knowledge. This review paper presents the
+applications of formal concept analysis for the analysis and knowledge
+discovery from biological data, including gene expression discretization, gene
+co-expression mining, gene expression clustering, finding genes in gene
+regulatory networks, enzyme/protein classifications, binding site
+classifications, and so on. It also presents a list of FCA-based software tools
+applied in biological domain and covers the challenges faced so far.
+",0.4328766465187073
+A Topological Approach to Spectral Clustering,Antonio Rieser,cs.LG stat.ML,"  We propose two related unsupervised clustering algorithms which, for input,
+take data assumed to be sampled from a uniform distribution supported on a
+metric space $X$, and output a clustering of the data based on the selection of
+a topological model for the connected components of $X$. Both algorithms work
+by selecting a graph on the samples from a natural one-parameter family of
+graphs, using a geometric criterion in the first case and an information
+theoretic criterion in the second. The estimated connected components of $X$
+are identified with the kernel of the associated graph Laplacian, which allows
+the algorithm to work without requiring the number of expected clusters or
+other auxiliary data as input.
+",0.4255985617637634
+"Predicting the future relevance of research institutions - The winning
+  solution of the KDD Cup 2016","Vlad Sandulescu, Mihai Chiru",cs.LG cs.DL cs.SI physics.soc-ph,"  The world's collective knowledge is evolving through research and new
+scientific discoveries. It is becoming increasingly difficult to objectively
+rank the impact research institutes have on global advancements. However, since
+the funding, governmental support, staff and students quality all mirror the
+projected quality of the institution, it becomes essential to measure the
+affiliation's rating in a transparent and widely accepted way. We propose and
+investigate several methods to rank affiliations based on the number of their
+accepted papers at future academic conferences. We carry out our investigation
+using publicly available datasets such as the Microsoft Academic Graph, a
+heterogeneous graph which contains various information about academic papers.
+We analyze several models, starting with a simple probabilities-based method
+and then gradually expand our training dataset, engineer many more features and
+use mixed models and gradient boosted decision trees models to improve our
+predictions.
+",0.41681748628616333
+Optimizing Text Quantifiers for Multivariate Loss Functions,Andrea Esuli and Fabrizio Sebastiani,cs.LG cs.IR,"  We address the problem of \emph{quantification}, a supervised learning task
+whose goal is, given a class, to estimate the relative frequency (or
+\emph{prevalence}) of the class in a dataset of unlabelled items.
+Quantification has several applications in data and text mining, such as
+estimating the prevalence of positive reviews in a set of reviews of a given
+product, or estimating the prevalence of a given support issue in a dataset of
+transcripts of phone calls to tech support. So far, quantification has been
+addressed by learning a general-purpose classifier, counting the unlabelled
+items which have been assigned the class, and tuning the obtained counts
+according to some heuristics. In this paper we depart from the tradition of
+using general-purpose classifiers, and use instead a supervised learning model
+for \emph{structured prediction}, capable of generating classifiers directly
+optimized for the (multivariate and non-linear) function used for evaluating
+quantification accuracy. The experiments that we have run on 5500 binary
+high-dimensional datasets (averaging more than 14,000 documents each) show that
+this method is more accurate, more stable, and more efficient than existing,
+state-of-the-art quantification methods.
+",0.413682222366333
+Integer-Programming Ensemble of Temporal-Relations Classifiers,"Catherine Kerr, Terri Hoare, Paula Carroll, Jakub Marecek",cs.CL cs.LG math.OC,"  The extraction and understanding of temporal events and their relations are
+major challenges in natural language processing. Processing text on a
+sentence-by-sentence or expression-by-expression basis often fails, in part due
+to the challenge of capturing the global consistency of the text. We present an
+ensemble method, which reconciles the outputs of multiple classifiers of
+temporal expressions across the text using integer programming. Computational
+experiments show that the ensemble improves upon the best individual results
+from two recent challenges, SemEval-2013 TempEval-3 (Temporal Annotation) and
+SemEval-2016 Task 12 (Clinical TempEval).
+",0.4122154712677002
+"Clustering, Coding, and the Concept of Similarity",L. Thorne McCarty,cs.LG,"  This paper develops a theory of clustering and coding which combines a
+geometric model with a probabilistic model in a principled way. The geometric
+model is a Riemannian manifold with a Riemannian metric, ${g}_{ij}({\bf x})$,
+which we interpret as a measure of dissimilarity. The probabilistic model
+consists of a stochastic process with an invariant probability measure which
+matches the density of the sample input data. The link between the two models
+is a potential function, $U({\bf x})$, and its gradient, $\nabla U({\bf x})$.
+We use the gradient to define the dissimilarity metric, which guarantees that
+our measure of dissimilarity will depend on the probability measure. Finally,
+we use the dissimilarity metric to define a coordinate system on the embedded
+Riemannian manifold, which gives us a low-dimensional encoding of our original
+data.
+",0.4121166467666626
+"Generation of a Supervised Classification Algorithm for Time-Series
+  Variable Stars with an Application to the LINEAR Dataset",Kyle B Johnston and Hakeem M Oluseyi,astro-ph.IM cs.LG,"  With the advent of digital astronomy, new benefits and new problems have been
+presented to the modern day astronomer. While data can be captured in a more
+efficient and accurate manor using digital means, the efficiency of data
+retrieval has led to an overload of scientific data for processing and storage.
+This paper will focus on the construction and application of a supervised
+pattern classification algorithm for the identification of variable stars.
+Given the reduction of a survey of stars into a standard feature space, the
+problem of using prior patterns to identify new observed patterns can be
+reduced to time tested classification methodologies and algorithms. Such
+supervised methods, so called because the user trains the algorithms prior to
+application using patterns with known classes or labels, provide a means to
+probabilistically determine the estimated class type of new observations. This
+paper will demonstrate the construction and application of a supervised
+classification algorithm on variable star data. The classifier is applied to a
+set of 192,744 LINEAR data points. Of the original samples, 34,451 unique stars
+were classified with high confidence (high level of probability of being the
+true class).
+",0.4102048873901367
+Graph Summarization Methods and Applications: A Survey,"Yike Liu, Tara Safavi, Abhilash Dighe, Danai Koutra",cs.IR cs.AI cs.DB cs.SI,"  While advances in computing resources have made processing enormous amounts
+of data possible, human ability to identify patterns in such data has not
+scaled accordingly. Efficient computational methods for condensing and
+simplifying data are thus becoming vital for extracting actionable insights. In
+particular, while data summarization techniques have been studied extensively,
+only recently has summarizing interconnected data, or graphs, become popular.
+This survey is a structured, comprehensive overview of the state-of-the-art
+methods for summarizing graph data. We first broach the motivation behind, and
+the challenges of, graph summarization. We then categorize summarization
+approaches by the type of graphs taken as input and further organize each
+category by core methodology. Finally, we discuss applications of summarization
+on real-world graphs and conclude by describing some open problems in the
+field.
+",0.4066888391971588
+"Multiple instance learning for sequence data with across bag
+  dependencies","Manel Zoghlami, Sabeur Aridhi, Mondher Maddouri, Engelbert Mephu
+  Nguifo",cs.LG,"  In Multiple Instance Learning (MIL) problem for sequence data, the instances
+inside the bags are sequences. In some real world applications such as
+bioinformatics, comparing a random couple of sequences makes no sense. In fact,
+each instance may have structural and/or functional relations with instances of
+other bags. Thus, the classification task should take into account this across
+bag relation. In this work, we present two novel MIL approaches for sequence
+data classification named ABClass and ABSim. ABClass extracts motifs from
+related instances and use them to encode sequences. A discriminative classifier
+is then applied to compute a partial classification result for each set of
+related sequences. ABSim uses a similarity measure to discriminate the related
+instances and to compute a scores matrix. For both approaches, an aggregation
+method is applied in order to generate the final classification result. We
+applied both approaches to solve the problem of bacterial Ionizing Radiation
+Resistance prediction. The experimental results of the presented approaches are
+satisfactory.
+",0.38461244106292725
+A Brain-like Cognitive Process with Shared Methods,Kieran Greer,cs.AI,"  This paper describes a new entropy-style of equation that may be useful in a
+general sense, but can be applied to a cognitive model with related processes.
+The model is based on the human brain, with automatic and distributed pattern
+activity. Methods for carrying out the different processes are suggested. The
+main purpose of this paper is to reaffirm earlier research on different
+knowledge-based and experience-based clustering techniques. The overall
+architecture has stayed essentially the same and so it is the localised
+processes or smaller details that have been updated. For example, a counting
+mechanism is used slightly differently, to measure a level of 'cohesion'
+instead of a 'correct' classification, over pattern instances. The introduction
+of features has further enhanced the architecture and the new entropy-style
+equation is proposed. While an earlier paper defined three levels of functional
+requirement, this paper re-defines the levels in a more human vernacular, with
+higher-level goals described in terms of action-result pairs.
+",0.383563756942749

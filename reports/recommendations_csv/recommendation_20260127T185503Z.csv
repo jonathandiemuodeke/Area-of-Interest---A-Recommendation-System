@@ -1,0 +1,162 @@
+title,authors,categories,abstract,score
+"Predicting the future relevance of research institutions - The winning
+  solution of the KDD Cup 2016","Vlad Sandulescu, Mihai Chiru",cs.LG cs.DL cs.SI physics.soc-ph,"  The world's collective knowledge is evolving through research and new
+scientific discoveries. It is becoming increasingly difficult to objectively
+rank the impact research institutes have on global advancements. However, since
+the funding, governmental support, staff and students quality all mirror the
+projected quality of the institution, it becomes essential to measure the
+affiliation's rating in a transparent and widely accepted way. We propose and
+investigate several methods to rank affiliations based on the number of their
+accepted papers at future academic conferences. We carry out our investigation
+using publicly available datasets such as the Microsoft Academic Graph, a
+heterogeneous graph which contains various information about academic papers.
+We analyze several models, starting with a simple probabilities-based method
+and then gradually expand our training dataset, engineer many more features and
+use mixed models and gradient boosted decision trees models to improve our
+predictions.
+",0.45695894956588745
+Is Intelligence Artificial?,Kieran Greer,cs.AI,"  Our understanding of intelligence is directed primarily at the human level.
+This paper attempts to give a more unifying definition that can be applied to
+the natural world in general and then Artificial Intelligence. The definition
+would be used more to qualify than quantify it and might help when making
+judgements on the matter. While correct behaviour is the preferred definition,
+a metric that is grounded in Kolmogorov's Complexity Theory is suggested, which
+leads to a measurement about entropy. A version of an accepted AI test is then
+put forward as the 'acid test' and might be what a free-thinking program would
+try to achieve. Recent work by the author has been more from a direction of
+mechanical processes, or ones that might operate automatically. This paper
+agrees that intelligence is a pro-active event, but also notes a second aspect
+to it that is in the background and mechanical. The paper suggests looking at
+intelligence and the conscious as being slightly different, where the conscious
+is this more mechanical aspect. In fact, a surprising conclusion can be a
+passive but intelligent brain being invoked by active and less intelligent
+senses.
+",0.4185997545719147
+Integer-Programming Ensemble of Temporal-Relations Classifiers,"Catherine Kerr, Terri Hoare, Paula Carroll, Jakub Marecek",cs.CL cs.LG math.OC,"  The extraction and understanding of temporal events and their relations are
+major challenges in natural language processing. Processing text on a
+sentence-by-sentence or expression-by-expression basis often fails, in part due
+to the challenge of capturing the global consistency of the text. We present an
+ensemble method, which reconciles the outputs of multiple classifiers of
+temporal expressions across the text using integer programming. Computational
+experiments show that the ensemble improves upon the best individual results
+from two recent challenges, SemEval-2013 TempEval-3 (Temporal Annotation) and
+SemEval-2016 Task 12 (Clinical TempEval).
+",0.41099995374679565
+The Latent Relation Mapping Engine: Algorithm and Experiments,Peter D. Turney (National Research Council of Canada),cs.CL cs.AI cs.LG,"  Many AI researchers and cognitive scientists have argued that analogy is the
+core of cognition. The most influential work on computational modeling of
+analogy-making is Structure Mapping Theory (SMT) and its implementation in the
+Structure Mapping Engine (SME). A limitation of SME is the requirement for
+complex hand-coded representations. We introduce the Latent Relation Mapping
+Engine (LRME), which combines ideas from SME and Latent Relational Analysis
+(LRA) in order to remove the requirement for hand-coded representations. LRME
+builds analogical mappings between lists of words, using a large corpus of raw
+text to automatically discover the semantic relations among the words. We
+evaluate LRME on a set of twenty analogical mapping problems, ten based on
+scientific analogies and ten based on common metaphors. LRME achieves
+human-level performance on the twenty problems. We compare LRME with a variety
+of alternative approaches and find that they are not able to reach the same
+level of performance.
+",0.39821934700012207
+"An Application of Answer Set Programming to the Field of Second Language
+  Acquisition",Daniela Inclezan,cs.AI,"  This paper explores the contributions of Answer Set Programming (ASP) to the
+study of an established theory from the field of Second Language Acquisition:
+Input Processing. The theory describes default strategies that learners of a
+second language use in extracting meaning out of a text, based on their
+knowledge of the second language and their background knowledge about the
+world. We formalized this theory in ASP, and as a result we were able to
+determine opportunities for refining its natural language description, as well
+as directions for future theory development. We applied our model to automating
+the prediction of how learners of English would interpret sentences containing
+the passive voice. We present a system, PIas, that uses these predictions to
+assist language instructors in designing teaching materials. To appear in
+Theory and Practice of Logic Programming (TPLP).
+",0.3904139995574951
+Introduzione all'Intelligenza Artificiale,Fabrizio Riguzzi,cs.AI,"  The paper presents an introduction to Artificial Intelligence (AI) in an
+accessible and informal but precise form. The paper focuses on the algorithmic
+aspects of the discipline, presenting the main techniques used in AI systems
+groped in symbolic and subsymbolic. The last part of the paper is devoted to
+the discussion ongoing among experts in the field and the public at large about
+on the advantages and disadvantages of AI and in particular on the possible
+dangers. The personal opinion of the author on this subject concludes the
+paper. -- --
+  L'articolo presenta un'introduzione all'Intelligenza Artificiale (IA) in
+forma divulgativa e informale ma precisa. L'articolo affronta prevalentemente
+gli aspetti informatici della disciplina, presentando le principali tecniche
+usate nei sistemi di IA divise in simboliche e subsimboliche. L'ultima parte
+dell'articolo presenta il dibattito in corso tra gli esperi e il pubblico su
+vantaggi e svantaggi dell'IA e in particolare sui possibili pericoli.
+L'articolo termina con l'opinione dell'autore al riguardo.
+",0.37824830412864685
+Utility-Theoretic Ranking for Semi-Automated Text Classification,"Giacomo Berardi, Andrea Esuli, Fabrizio Sebastiani",cs.LG,"  \emph{Semi-Automated Text Classification} (SATC) may be defined as the task
+of ranking a set $\mathcal{D}$ of automatically labelled textual documents in
+such a way that, if a human annotator validates (i.e., inspects and corrects
+where appropriate) the documents in a top-ranked portion of $\mathcal{D}$ with
+the goal of increasing the overall labelling accuracy of $\mathcal{D}$, the
+expected increase is maximized. An obvious SATC strategy is to rank
+$\mathcal{D}$ so that the documents that the classifier has labelled with the
+lowest confidence are top-ranked. In this work we show that this strategy is
+suboptimal. We develop new utility-theoretic ranking methods based on the
+notion of \emph{validation gain}, defined as the improvement in classification
+effectiveness that would derive by validating a given automatically labelled
+document. We also propose a new effectiveness measure for SATC-oriented ranking
+methods, based on the expected reduction in classification error brought about
+by partially validating a list generated by a given ranking method. We report
+the results of experiments showing that, with respect to the baseline method
+above, and according to the proposed measure, our utility-theoretic ranking
+methods can achieve substantially higher expected reductions in classification
+error.
+",0.3679831027984619
+Optimizing Text Quantifiers for Multivariate Loss Functions,Andrea Esuli and Fabrizio Sebastiani,cs.LG cs.IR,"  We address the problem of \emph{quantification}, a supervised learning task
+whose goal is, given a class, to estimate the relative frequency (or
+\emph{prevalence}) of the class in a dataset of unlabelled items.
+Quantification has several applications in data and text mining, such as
+estimating the prevalence of positive reviews in a set of reviews of a given
+product, or estimating the prevalence of a given support issue in a dataset of
+transcripts of phone calls to tech support. So far, quantification has been
+addressed by learning a general-purpose classifier, counting the unlabelled
+items which have been assigned the class, and tuning the obtained counts
+according to some heuristics. In this paper we depart from the tradition of
+using general-purpose classifiers, and use instead a supervised learning model
+for \emph{structured prediction}, capable of generating classifiers directly
+optimized for the (multivariate and non-linear) function used for evaluating
+quantification accuracy. The experiments that we have run on 5500 binary
+high-dimensional datasets (averaging more than 14,000 documents each) show that
+this method is more accurate, more stable, and more efficient than existing,
+state-of-the-art quantification methods.
+",0.3674941956996918
+"On the Effects of Low-Quality Training Data on Information Extraction
+  from Clinical Reports",Diego Marcheggiani and Fabrizio Sebastiani,cs.LG cs.CL cs.IR,"  In the last five years there has been a flurry of work on information
+extraction from clinical documents, i.e., on algorithms capable of extracting,
+from the informal and unstructured texts that are generated during everyday
+clinical practice, mentions of concepts relevant to such practice. Most of this
+literature is about methods based on supervised learning, i.e., methods for
+training an information extraction system from manually annotated examples.
+While a lot of work has been devoted to devising learning methods that generate
+more and more accurate information extractors, no work has been devoted to
+investigating the effect of the quality of training data on the learning
+process. Low quality in training data often derives from the fact that the
+person who has annotated the data is different from the one against whose
+judgment the automatically annotated data must be evaluated. In this paper we
+test the impact of such data quality issues on the accuracy of information
+extraction systems as applied to the clinical domain. We do this by comparing
+the accuracy deriving from training data annotated by the authoritative coder
+(i.e., the one who has also annotated the test data, and by whose judgment we
+must abide), with the accuracy deriving from training data annotated by a
+different coder. The results indicate that, although the disagreement between
+the two coders (as measured on the training set) is substantial, the difference
+is (surprisingly enough) not always statistically significant.
+",0.36619359254837036
+Superintelligence cannot be contained: Lessons from Computability Theory,"Manuel Alfonseca, Manuel Cebrian, Antonio Fernandez Anta, Lorenzo
+  Coviello, Andres Abeliuk, Iyad Rahwan",cs.CY cs.AI,"  Superintelligence is a hypothetical agent that possesses intelligence far
+surpassing that of the brightest and most gifted human minds. In light of
+recent advances in machine intelligence, a number of scientists, philosophers
+and technologists have revived the discussion about the potential catastrophic
+risks entailed by such an entity. In this article, we trace the origins and
+development of the neo-fear of superintelligence, and some of the major
+proposals for its containment. We argue that such containment is, in principle,
+impossible, due to fundamental limits inherent to computing itself. Assuming
+that a superintelligence will contain a program that includes all the programs
+that can be executed by a universal Turing machine on input potentially as
+complex as the state of the world, strict containment requires simulations of
+such a program, something theoretically (and practically) infeasible.
+",0.3546289801597595

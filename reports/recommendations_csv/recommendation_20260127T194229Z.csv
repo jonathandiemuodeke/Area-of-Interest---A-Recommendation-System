@@ -1,0 +1,71 @@
+title,authors,categories,abstract,score
+Generating Explanations for Biomedical Queries,"Esra Erdem, Umut Oztok",cs.AI cs.LO,"  We introduce novel mathematical models and algorithms to generate (shortest
+or k different) explanations for biomedical queries, using answer set
+programming. We implement these algorithms and integrate them in BIOQUERY-ASP.
+We illustrate the usefulness of these methods with some complex biomedical
+queries related to drug discovery, over the biomedical knowledge resources
+PHARMGKB, DRUGBANK, BIOGRID, CTD, SIDER, DISEASE ONTOLOGY and ORPHADATA. To
+appear in Theory and Practice of Logic Programming (TPLP).
+",0.41439270973205566
+Protein-Ligand Scoring with Convolutional Neural Networks,"Matthew Ragoza (1), Joshua Hochuli (1), Elisa Idrobo (2), Jocelyn
+  Sunseri (1) and David Ryan Koes (1) ((1) University of Pittsburgh, (2) The
+  College of New Jersey)",stat.ML cs.LG q-bio.BM,"  Computational approaches to drug discovery can reduce the time and cost
+associated with experimental assays and enable the screening of novel
+chemotypes. Structure-based drug design methods rely on scoring functions to
+rank and predict binding affinities and poses. The ever-expanding amount of
+protein-ligand binding and structural data enables the use of deep machine
+learning techniques for protein-ligand scoring.
+  We describe convolutional neural network (CNN) scoring functions that take as
+input a comprehensive 3D representation of a protein-ligand interaction. A CNN
+scoring function automatically learns the key features of protein-ligand
+interactions that correlate with binding. We train and optimize our CNN scoring
+functions to discriminate between correct and incorrect binding poses and known
+binders and non-binders. We find that our CNN scoring function outperforms the
+AutoDock Vina scoring function when ranking poses both for pose prediction and
+virtual screening.
+",0.4109950661659241
+Superintelligence cannot be contained: Lessons from Computability Theory,"Manuel Alfonseca, Manuel Cebrian, Antonio Fernandez Anta, Lorenzo
+  Coviello, Andres Abeliuk, Iyad Rahwan",cs.CY cs.AI,"  Superintelligence is a hypothetical agent that possesses intelligence far
+surpassing that of the brightest and most gifted human minds. In light of
+recent advances in machine intelligence, a number of scientists, philosophers
+and technologists have revived the discussion about the potential catastrophic
+risks entailed by such an entity. In this article, we trace the origins and
+development of the neo-fear of superintelligence, and some of the major
+proposals for its containment. We argue that such containment is, in principle,
+impossible, due to fundamental limits inherent to computing itself. Assuming
+that a superintelligence will contain a program that includes all the programs
+that can be executed by a universal Turing machine on input potentially as
+complex as the state of the world, strict containment requires simulations of
+such a program, something theoretically (and practically) infeasible.
+",0.3784365952014923
+Is Intelligence Artificial?,Kieran Greer,cs.AI,"  Our understanding of intelligence is directed primarily at the human level.
+This paper attempts to give a more unifying definition that can be applied to
+the natural world in general and then Artificial Intelligence. The definition
+would be used more to qualify than quantify it and might help when making
+judgements on the matter. While correct behaviour is the preferred definition,
+a metric that is grounded in Kolmogorov's Complexity Theory is suggested, which
+leads to a measurement about entropy. A version of an accepted AI test is then
+put forward as the 'acid test' and might be what a free-thinking program would
+try to achieve. Recent work by the author has been more from a direction of
+mechanical processes, or ones that might operate automatically. This paper
+agrees that intelligence is a pro-active event, but also notes a second aspect
+to it that is in the background and mechanical. The paper suggests looking at
+intelligence and the conscious as being slightly different, where the conscious
+is this more mechanical aspect. In fact, a surprising conclusion can be a
+passive but intelligent brain being invoked by active and less intelligent
+senses.
+",0.3780550956726074
+"Analysis of Microarray Data using Artificial Intelligence Based
+  Techniques",Khalid Raza,cs.AI cs.CE q-bio.GN,"  Microarray is one of the essential technologies used by the biologist to
+measure genome-wide expression levels of genes in a particular organism under
+some particular conditions or stimuli. As microarrays technologies have become
+more prevalent, the challenges of analyzing these data for getting better
+insight about biological processes have essentially increased. Due to
+availability of artificial intelligence based sophisticated computational
+techniques, such as artificial neural networks, fuzzy logic, genetic
+algorithms, and many other nature-inspired algorithms, it is possible to
+analyse microarray gene expression data in more better way. Here, we reviewed
+artificial intelligence based techniques for the analysis of microarray gene
+expression data. Further, challenges in the field and future work direction
+have also been suggested.
+",0.35427576303482056

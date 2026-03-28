@@ -1,0 +1,17 @@
+# config.yaml - basic paths and defaults
+data:
+  cleaned_csv: data/processed/arxiv_cleaned_gpu.csv
+  embeddings: data/processed/sbert_embeddings.npy
+
+faiss:
+  index_path: data/processed/faiss_index.index # optional; app will build in-memory if missing
+
+model:
+  sbert_model: data/processed/sbert_model.pkl
+
+app:
+  default_top_n: 5
+  max_top_n: 20
+  temp_dir: tmp
+  json_log: reports/recommendation_log.json
+  csv_outdir: reports/recommendations_csv

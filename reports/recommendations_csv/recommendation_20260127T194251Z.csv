@@ -1,0 +1,82 @@
+title,authors,categories,abstract,score
+Protein-Ligand Scoring with Convolutional Neural Networks,"Matthew Ragoza (1), Joshua Hochuli (1), Elisa Idrobo (2), Jocelyn
+  Sunseri (1) and David Ryan Koes (1) ((1) University of Pittsburgh, (2) The
+  College of New Jersey)",stat.ML cs.LG q-bio.BM,"  Computational approaches to drug discovery can reduce the time and cost
+associated with experimental assays and enable the screening of novel
+chemotypes. Structure-based drug design methods rely on scoring functions to
+rank and predict binding affinities and poses. The ever-expanding amount of
+protein-ligand binding and structural data enables the use of deep machine
+learning techniques for protein-ligand scoring.
+  We describe convolutional neural network (CNN) scoring functions that take as
+input a comprehensive 3D representation of a protein-ligand interaction. A CNN
+scoring function automatically learns the key features of protein-ligand
+interactions that correlate with binding. We train and optimize our CNN scoring
+functions to discriminate between correct and incorrect binding poses and known
+binders and non-binders. We find that our CNN scoring function outperforms the
+AutoDock Vina scoring function when ranking poses both for pose prediction and
+virtual screening.
+",0.2542312741279602
+Generating Explanations for Biomedical Queries,"Esra Erdem, Umut Oztok",cs.AI cs.LO,"  We introduce novel mathematical models and algorithms to generate (shortest
+or k different) explanations for biomedical queries, using answer set
+programming. We implement these algorithms and integrate them in BIOQUERY-ASP.
+We illustrate the usefulness of these methods with some complex biomedical
+queries related to drug discovery, over the biomedical knowledge resources
+PHARMGKB, DRUGBANK, BIOGRID, CTD, SIDER, DISEASE ONTOLOGY and ORPHADATA. To
+appear in Theory and Practice of Logic Programming (TPLP).
+",0.23523736000061035
+Discriminative Embeddings of Latent Variable Models for Structured Data,"Hanjun Dai, Bo Dai, Le Song",cs.LG,"  Kernel classifiers and regressors designed for structured data, such as
+sequences, trees and graphs, have significantly advanced a number of
+interdisciplinary areas such as computational biology and drug design.
+Typically, kernels are designed beforehand for a data type which either exploit
+statistics of the structures or make use of probabilistic generative models,
+and then a discriminative classifier is learned based on the kernels via convex
+optimization. However, such an elegant two-stage approach also limited kernel
+methods from scaling up to millions of data points, and exploiting
+discriminative information to learn feature representations.
+  We propose, structure2vec, an effective and scalable approach for structured
+data representation based on the idea of embedding latent variable models into
+feature spaces, and learning such feature spaces using discriminative
+information. Interestingly, structure2vec extracts features by performing a
+sequence of function mappings in a way similar to graphical model inference
+procedures, such as mean field and belief propagation. In applications
+involving millions of data points, we showed that structure2vec runs 2 times
+faster, produces models which are $10,000$ times smaller, while at the same
+time achieving the state-of-the-art predictive performance.
+",0.18001508712768555
+Transferring Knowledge from Text to Predict Disease Onset,"Yun Liu, Kun-Ta Chuang, Fu-Wen Liang, Huey-Jen Su, Collin M. Stultz,
+  John V. Guttag",cs.LG cs.CL,"  In many domains such as medicine, training data is in short supply. In such
+cases, external knowledge is often helpful in building predictive models. We
+propose a novel method to incorporate publicly available domain expertise to
+build accurate models. Specifically, we use word2vec models trained on a
+domain-specific corpus to estimate the relevance of each feature's text
+description to the prediction problem. We use these relevance estimates to
+rescale the features, causing more important features to experience weaker
+regularization.
+  We apply our method to predict the onset of five chronic diseases in the next
+five years in two genders and two age groups. Our rescaling approach improves
+the accuracy of the model, particularly when there are few positive examples.
+Furthermore, our method selects 60% fewer features, easing interpretation by
+physicians. Our method is applicable to other domains where feature and outcome
+descriptions are available.
+",0.1594952940940857
+"Using temporal abduction for biosignal interpretation: A case study on
+  QRS detection","Tom\'as Teijeiro, Paulo F\'elix and Jes\'us Presedo",cs.AI,"  In this work, we propose an abductive framework for biosignal interpretation,
+based on the concept of Temporal Abstraction Patterns. A temporal abstraction
+pattern defines an abstraction relation between an observation hypothesis and a
+set of observations constituting its evidence support. New observations are
+generated abductively from any subset of the evidence of a pattern, building an
+abstraction hierarchy of observations in which higher levels contain those
+observations with greater interpretative value of the physiological processes
+underlying a given signal. Non-monotonic reasoning techniques have been applied
+to this model in order to find the best interpretation of a set of initial
+observations, permitting even to correct these observations by removing, adding
+or modifying them in order to make them consistent with the available domain
+knowledge. Some preliminary experiments have been conducted to apply this
+framework to a well known and bounded problem: the QRS detection on ECG
+signals. The objective is not to provide a new better QRS detector, but to test
+the validity of an abductive paradigm. These experiments show that a knowledge
+base comprising just a few very simple rhythm abstraction patterns can enhance
+the results of a state of the art algorithm by significantly improving its
+detection F1-score, besides proving the ability of the abductive framework to
+correct both sensitivity and specificity failures.
+",0.14592745900154114

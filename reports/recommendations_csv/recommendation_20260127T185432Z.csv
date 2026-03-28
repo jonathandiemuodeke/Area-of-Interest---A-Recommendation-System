@@ -1,0 +1,145 @@
+title,authors,categories,abstract,score
+"Predicting the future relevance of research institutions - The winning
+  solution of the KDD Cup 2016","Vlad Sandulescu, Mihai Chiru",cs.LG cs.DL cs.SI physics.soc-ph,"  The world's collective knowledge is evolving through research and new
+scientific discoveries. It is becoming increasingly difficult to objectively
+rank the impact research institutes have on global advancements. However, since
+the funding, governmental support, staff and students quality all mirror the
+projected quality of the institution, it becomes essential to measure the
+affiliation's rating in a transparent and widely accepted way. We propose and
+investigate several methods to rank affiliations based on the number of their
+accepted papers at future academic conferences. We carry out our investigation
+using publicly available datasets such as the Microsoft Academic Graph, a
+heterogeneous graph which contains various information about academic papers.
+We analyze several models, starting with a simple probabilities-based method
+and then gradually expand our training dataset, engineer many more features and
+use mixed models and gradient boosted decision trees models to improve our
+predictions.
+",0.44706881046295166
+Protein-Ligand Scoring with Convolutional Neural Networks,"Matthew Ragoza (1), Joshua Hochuli (1), Elisa Idrobo (2), Jocelyn
+  Sunseri (1) and David Ryan Koes (1) ((1) University of Pittsburgh, (2) The
+  College of New Jersey)",stat.ML cs.LG q-bio.BM,"  Computational approaches to drug discovery can reduce the time and cost
+associated with experimental assays and enable the screening of novel
+chemotypes. Structure-based drug design methods rely on scoring functions to
+rank and predict binding affinities and poses. The ever-expanding amount of
+protein-ligand binding and structural data enables the use of deep machine
+learning techniques for protein-ligand scoring.
+  We describe convolutional neural network (CNN) scoring functions that take as
+input a comprehensive 3D representation of a protein-ligand interaction. A CNN
+scoring function automatically learns the key features of protein-ligand
+interactions that correlate with binding. We train and optimize our CNN scoring
+functions to discriminate between correct and incorrect binding poses and known
+binders and non-binders. We find that our CNN scoring function outperforms the
+AutoDock Vina scoring function when ranking poses both for pose prediction and
+virtual screening.
+",0.4194890856742859
+"Analysis of Microarray Data using Artificial Intelligence Based
+  Techniques",Khalid Raza,cs.AI cs.CE q-bio.GN,"  Microarray is one of the essential technologies used by the biologist to
+measure genome-wide expression levels of genes in a particular organism under
+some particular conditions or stimuli. As microarrays technologies have become
+more prevalent, the challenges of analyzing these data for getting better
+insight about biological processes have essentially increased. Due to
+availability of artificial intelligence based sophisticated computational
+techniques, such as artificial neural networks, fuzzy logic, genetic
+algorithms, and many other nature-inspired algorithms, it is possible to
+analyse microarray gene expression data in more better way. Here, we reviewed
+artificial intelligence based techniques for the analysis of microarray gene
+expression data. Further, challenges in the field and future work direction
+have also been suggested.
+",0.3762303590774536
+Discriminative Embeddings of Latent Variable Models for Structured Data,"Hanjun Dai, Bo Dai, Le Song",cs.LG,"  Kernel classifiers and regressors designed for structured data, such as
+sequences, trees and graphs, have significantly advanced a number of
+interdisciplinary areas such as computational biology and drug design.
+Typically, kernels are designed beforehand for a data type which either exploit
+statistics of the structures or make use of probabilistic generative models,
+and then a discriminative classifier is learned based on the kernels via convex
+optimization. However, such an elegant two-stage approach also limited kernel
+methods from scaling up to millions of data points, and exploiting
+discriminative information to learn feature representations.
+  We propose, structure2vec, an effective and scalable approach for structured
+data representation based on the idea of embedding latent variable models into
+feature spaces, and learning such feature spaces using discriminative
+information. Interestingly, structure2vec extracts features by performing a
+sequence of function mappings in a way similar to graphical model inference
+procedures, such as mean field and belief propagation. In applications
+involving millions of data points, we showed that structure2vec runs 2 times
+faster, produces models which are $10,000$ times smaller, while at the same
+time achieving the state-of-the-art predictive performance.
+",0.3522570729255676
+The Fractal Dimension of SAT Formulas,"C. Ans\'otegui (1), M. L. Bonet (2), J. Gir\'aldez-Cru (3) and J. Levy
+  (3) ((1) DIEI, Univ. de Lleida, (2) LSI, UPC, (3) IIIA-CSIC)",cs.AI,"  Modern SAT solvers have experienced a remarkable progress on solving
+industrial instances. Most of the techniques have been developed after an
+intensive experimental testing process. Recently, there have been some attempts
+to analyze the structure of these formulas in terms of complex networks, with
+the long-term aim of explaining the success of these SAT solving techniques,
+and possibly improving them.
+  We study the fractal dimension of SAT formulas, and show that most industrial
+families of formulas are self-similar, with a small fractal dimension. We also
+show that this dimension is not affected by the addition of learnt clauses. We
+explore how the dimension of a formula, together with other graph properties
+can be used to characterize SAT instances. Finally, we give empirical evidence
+that these graph properties can be used in state-of-the-art portfolios.
+",0.343801349401474
+Generating Explanations for Biomedical Queries,"Esra Erdem, Umut Oztok",cs.AI cs.LO,"  We introduce novel mathematical models and algorithms to generate (shortest
+or k different) explanations for biomedical queries, using answer set
+programming. We implement these algorithms and integrate them in BIOQUERY-ASP.
+We illustrate the usefulness of these methods with some complex biomedical
+queries related to drug discovery, over the biomedical knowledge resources
+PHARMGKB, DRUGBANK, BIOGRID, CTD, SIDER, DISEASE ONTOLOGY and ORPHADATA. To
+appear in Theory and Practice of Logic Programming (TPLP).
+",0.3369855284690857
+Formal Concept Analysis for Knowledge Discovery from Biological Data,Khalid Raza,cs.AI cs.CE q-bio.GN,"  Due to rapid advancement in high-throughput techniques, such as microarrays
+and next generation sequencing technologies, biological data are increasing
+exponentially. The current challenge in computational biology and
+bioinformatics research is how to analyze these huge raw biological data to
+extract biologically meaningful knowledge. This review paper presents the
+applications of formal concept analysis for the analysis and knowledge
+discovery from biological data, including gene expression discretization, gene
+co-expression mining, gene expression clustering, finding genes in gene
+regulatory networks, enzyme/protein classifications, binding site
+classifications, and so on. It also presents a list of FCA-based software tools
+applied in biological domain and covers the challenges faced so far.
+",0.33360275626182556
+Superintelligence cannot be contained: Lessons from Computability Theory,"Manuel Alfonseca, Manuel Cebrian, Antonio Fernandez Anta, Lorenzo
+  Coviello, Andres Abeliuk, Iyad Rahwan",cs.CY cs.AI,"  Superintelligence is a hypothetical agent that possesses intelligence far
+surpassing that of the brightest and most gifted human minds. In light of
+recent advances in machine intelligence, a number of scientists, philosophers
+and technologists have revived the discussion about the potential catastrophic
+risks entailed by such an entity. In this article, we trace the origins and
+development of the neo-fear of superintelligence, and some of the major
+proposals for its containment. We argue that such containment is, in principle,
+impossible, due to fundamental limits inherent to computing itself. Assuming
+that a superintelligence will contain a program that includes all the programs
+that can be executed by a universal Turing machine on input potentially as
+complex as the state of the world, strict containment requires simulations of
+such a program, something theoretically (and practically) infeasible.
+",0.319620281457901
+Discovering containment: from infants to machines,"Shimon Ullman, Nimrod Dorfman, Daniel Harari",q-bio.NC cs.CV cs.LG,"  Current artificial learning systems can recognize thousands of visual
+categories, or play Go at a champion""s level, but cannot explain infants
+learning, in particular the ability to learn complex concepts without guidance,
+in a specific order. A notable example is the category of 'containers' and the
+notion of containment, one of the earliest spatial relations to be learned,
+starting already at 2.5 months, and preceding other common relations (e.g.,
+support). Such spontaneous unsupervised learning stands in contrast with
+current highly successful computational models, which learn in a supervised
+manner, that is, by using large data sets of labeled examples. How can
+meaningful concepts be learned without guidance, and what determines the
+trajectory of infant learning, making some notions appear consistently earlier
+than others?
+",0.31657350063323975
+Fast Kronecker product kernel methods via generalized vec trick,"Antti Airola, Tapio Pahikkala",stat.ML cs.LG,"  Kronecker product kernel provides the standard approach in the kernel methods
+literature for learning from graph data, where edges are labeled and both start
+and end vertices have their own feature representations. The methods allow
+generalization to such new edges, whose start and end vertices do not appear in
+the training data, a setting known as zero-shot or zero-data learning. Such a
+setting occurs in numerous applications, including drug-target interaction
+prediction, collaborative filtering and information retrieval. Efficient
+training algorithms based on the so-called vec trick, that makes use of the
+special structure of the Kronecker product, are known for the case where the
+training data is a complete bipartite graph. In this work we generalize these
+results to non-complete training graphs. This allows us to derive a general
+framework for training Kronecker product kernel methods, as specific examples
+we implement Kronecker ridge regression and support vector machine algorithms.
+Experimental results demonstrate that the proposed approach leads to accurate
+models, while allowing order of magnitude improvements in training and
+prediction time.
+",0.3137468099594116

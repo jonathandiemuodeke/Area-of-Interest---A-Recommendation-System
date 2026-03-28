@@ -1,0 +1,168 @@
+title,authors,categories,abstract,score
+"A Critical Connectivity Radius for Segmenting Randomly-Generated, High
+  Dimensional Data Points",Robert A. Murphy,cs.LG,"  Motivated by a $2$-dimensional (unsupervised) image segmentation task whereby
+local regions of pixels are clustered via edge detection methods, a more
+general probabilistic mathematical framework is devised. Critical thresholds
+are calculated that indicate strong correlation between randomly-generated,
+high dimensional data points that have been projected into structures in a
+partition of a bounded, $2$-dimensional area, of which, an image is a special
+case. A neighbor concept for structures in the partition is defined and a
+critical radius is uncovered. Measured from a central structure in localized
+regions of the partition, the radius indicates strong, long and short range
+correlation in the count of occupied structures. The size of a short interval
+of radii is estimated upon which the transition from short-to-long range
+correlation is virtually assured, which defines a demarcation of when an image
+ceases to be ""interesting"".
+",0.4350737929344177
+"Clustering, Coding, and the Concept of Similarity",L. Thorne McCarty,cs.LG,"  This paper develops a theory of clustering and coding which combines a
+geometric model with a probabilistic model in a principled way. The geometric
+model is a Riemannian manifold with a Riemannian metric, ${g}_{ij}({\bf x})$,
+which we interpret as a measure of dissimilarity. The probabilistic model
+consists of a stochastic process with an invariant probability measure which
+matches the density of the sample input data. The link between the two models
+is a potential function, $U({\bf x})$, and its gradient, $\nabla U({\bf x})$.
+We use the gradient to define the dissimilarity metric, which guarantees that
+our measure of dissimilarity will depend on the probability measure. Finally,
+we use the dissimilarity metric to define a coordinate system on the embedded
+Riemannian manifold, which gives us a low-dimensional encoding of our original
+data.
+",0.4176781475543976
+A Topological Approach to Spectral Clustering,Antonio Rieser,cs.LG stat.ML,"  We propose two related unsupervised clustering algorithms which, for input,
+take data assumed to be sampled from a uniform distribution supported on a
+metric space $X$, and output a clustering of the data based on the selection of
+a topological model for the connected components of $X$. Both algorithms work
+by selecting a graph on the samples from a natural one-parameter family of
+graphs, using a geometric criterion in the first case and an information
+theoretic criterion in the second. The estimated connected components of $X$
+are identified with the kernel of the associated graph Laplacian, which allows
+the algorithm to work without requiring the number of expected clusters or
+other auxiliary data as input.
+",0.38869714736938477
+Distributed Clustering and Learning Over Networks,Xiaochuan Zhao and Ali H. Sayed,math.OC cs.LG cs.MA cs.SY stat.ML,"  Distributed processing over networks relies on in-network processing and
+cooperation among neighboring agents. Cooperation is beneficial when agents
+share a common objective. However, in many applications agents may belong to
+different clusters that pursue different objectives. Then, indiscriminate
+cooperation will lead to undesired results. In this work, we propose an
+adaptive clustering and learning scheme that allows agents to learn which
+neighbors they should cooperate with and which other neighbors they should
+ignore. In doing so, the resulting algorithm enables the agents to identify
+their clusters and to attain improved learning and estimation accuracy over
+networks. We carry out a detailed mean-square analysis and assess the error
+probabilities of Types I and II, i.e., false alarm and mis-detection, for the
+clustering mechanism. Among other results, we establish that these
+probabilities decay exponentially with the step-sizes so that the probability
+of correct clustering can be made arbitrarily close to one.
+",0.37254831194877625
+"Learning Features and their Transformations by Spatial and Temporal
+  Spherical Clustering","Jayanta K. Dutta, Bonny Banerjee",cs.NE cs.AI cs.CV cs.LG q-bio.NC,"  Learning features invariant to arbitrary transformations in the data is a
+requirement for any recognition system, biological or artificial. It is now
+widely accepted that simple cells in the primary visual cortex respond to
+features while the complex cells respond to features invariant to different
+transformations. We present a novel two-layered feedforward neural model that
+learns features in the first layer by spatial spherical clustering and
+invariance to transformations in the second layer by temporal spherical
+clustering. Learning occurs in an online and unsupervised manner following the
+Hebbian rule. When exposed to natural videos acquired by a camera mounted on a
+cat's head, the first and second layer neurons in our model develop simple and
+complex cell-like receptive field properties. The model can predict by learning
+lateral connections among the first layer neurons. A topographic map to their
+spatial features emerges by exponentially decaying the flow of activation with
+distance from one neuron to another in the first layer that fire in close
+temporal proximity, thereby minimizing the pooling length in an online manner
+simultaneously with feature learning.
+",0.36709868907928467
+Dimension Reduction with Non-degrading Generalization,Pitoyo Hartono,cs.LG cs.NE,"  Visualizing high dimensional data by projecting them into two or three
+dimensional space is one of the most effective ways to intuitively understand
+the data's underlying characteristics, for example their class neighborhood
+structure. While data visualization in low dimensional space can be efficient
+for revealing the data's underlying characteristics, classifying a new sample
+in the reduced-dimensional space is not always beneficial because of the loss
+of information in expressing the data. It is possible to classify the data in
+the high dimensional space, while visualizing them in the low dimensional
+space, but in this case, the visualization is often meaningless because it
+fails to illustrate the underlying characteristics that are crucial for the
+classification process.
+  In this paper, the performance-preserving property of the previously proposed
+Restricted Radial Basis Function Network in reducing the dimension of labeled
+data is explained. Here, it is argued through empirical experiments that the
+internal representation of the Restricted Radial Basis Function Network, which
+during the supervised learning process organizes a visualizable two dimensional
+map, does not only preserve the topographical structure of high dimensional
+data but also captures their class neighborhood structures that are important
+for classifying them. Hence, unlike many of the existing dimension reduction
+methods, the Restricted Radial Basis Function Network offers two dimensional
+visualization that is strongly correlated with the classification process.
+",0.35986924171447754
+"Multiple Instance Learning: A Survey of Problem Characteristics and
+  Applications","Marc-Andr\'e Carbonneau, Veronika Cheplygina, Eric Granger and
+  Ghyslain Gagnon",cs.CV cs.AI cs.IR,"  Multiple instance learning (MIL) is a form of weakly supervised learning
+where training instances are arranged in sets, called bags, and a label is
+provided for the entire bag. This formulation is gaining interest because it
+naturally fits various problems and allows to leverage weakly labeled data.
+Consequently, it has been used in diverse application fields such as computer
+vision and document classification. However, learning from bags raises
+important challenges that are unique to MIL. This paper provides a
+comprehensive survey of the characteristics which define and differentiate the
+types of MIL problems. Until now, these problem characteristics have not been
+formally identified and described. As a result, the variations in performance
+of MIL algorithms from one data set to another are difficult to explain. In
+this paper, MIL problem characteristics are grouped into four broad categories:
+the composition of the bags, the types of data distribution, the ambiguity of
+instance labels, and the task to be performed. Methods specialized to address
+each category are reviewed. Then, the extent to which these characteristics
+manifest themselves in key MIL application areas are described. Finally,
+experiments are conducted to compare the performance of 16 state-of-the-art MIL
+methods on selected problem characteristics. This paper provides insight on how
+the problem characteristics affect MIL algorithms, recommendations for future
+benchmarking and promising avenues for research.
+",0.35654598474502563
+Metrics for Multivariate Dictionaries,Sylvain Chevallier and Quentin Barth\'elemy and Jamal Atif,cs.LG stat.ML,"  Overcomplete representations and dictionary learning algorithms kept
+attracting a growing interest in the machine learning community. This paper
+addresses the emerging problem of comparing multivariate overcomplete
+representations. Despite a recurrent need to rely on a distance for learning or
+assessing multivariate overcomplete representations, no metrics in their
+underlying spaces have yet been proposed. Henceforth we propose to study
+overcomplete representations from the perspective of frame theory and matrix
+manifolds. We consider distances between multivariate dictionaries as distances
+between their spans which reveal to be elements of a Grassmannian manifold. We
+introduce Wasserstein-like set-metrics defined on Grassmannian spaces and study
+their properties both theoretically and numerically. Indeed a deep experimental
+study based on tailored synthetic datasetsand real EEG signals for
+Brain-Computer Interfaces (BCI) have been conducted. In particular, the
+introduced metrics have been embedded in clustering algorithm and applied to
+BCI Competition IV-2a for dataset quality assessment. Besides, a principled
+connection is made between three close but still disjoint research fields,
+namely, Grassmannian packing, dictionary learning and compressed sensing.
+",0.3474479615688324
+"Generation of a Supervised Classification Algorithm for Time-Series
+  Variable Stars with an Application to the LINEAR Dataset",Kyle B Johnston and Hakeem M Oluseyi,astro-ph.IM cs.LG,"  With the advent of digital astronomy, new benefits and new problems have been
+presented to the modern day astronomer. While data can be captured in a more
+efficient and accurate manor using digital means, the efficiency of data
+retrieval has led to an overload of scientific data for processing and storage.
+This paper will focus on the construction and application of a supervised
+pattern classification algorithm for the identification of variable stars.
+Given the reduction of a survey of stars into a standard feature space, the
+problem of using prior patterns to identify new observed patterns can be
+reduced to time tested classification methodologies and algorithms. Such
+supervised methods, so called because the user trains the algorithms prior to
+application using patterns with known classes or labels, provide a means to
+probabilistically determine the estimated class type of new observations. This
+paper will demonstrate the construction and application of a supervised
+classification algorithm on variable star data. The classifier is applied to a
+set of 192,744 LINEAR data points. Of the original samples, 34,451 unique stars
+were classified with high confidence (high level of probability of being the
+true class).
+",0.34714004397392273
+Learning image transformations without training examples,Sergey Pankov,cs.LG cs.CV,"  The use of image transformations is essential for efficient modeling and
+learning of visual data. But the class of relevant transformations is large:
+affine transformations, projective transformations, elastic deformations, ...
+the list goes on. Therefore, learning these transformations, rather than hand
+coding them, is of great conceptual interest. To the best of our knowledge, all
+the related work so far has been concerned with either supervised or weakly
+supervised learning (from correlated sequences, video streams, or
+image-transform pairs). In this paper, on the contrary, we present a simple
+method for learning affine and elastic transformations when no examples of
+these transformations are explicitly given, and no prior knowledge of space
+(such as ordering of pixels) is included either. The system has only access to
+a moderately large database of natural images arranged in no particular order.
+",0.346383273601532

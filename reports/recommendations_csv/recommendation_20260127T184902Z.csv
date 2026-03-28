@@ -1,0 +1,103 @@
+title,authors,categories,abstract,score
+Formal Concept Analysis for Knowledge Discovery from Biological Data,Khalid Raza,cs.AI cs.CE q-bio.GN,"  Due to rapid advancement in high-throughput techniques, such as microarrays
+and next generation sequencing technologies, biological data are increasing
+exponentially. The current challenge in computational biology and
+bioinformatics research is how to analyze these huge raw biological data to
+extract biologically meaningful knowledge. This review paper presents the
+applications of formal concept analysis for the analysis and knowledge
+discovery from biological data, including gene expression discretization, gene
+co-expression mining, gene expression clustering, finding genes in gene
+regulatory networks, enzyme/protein classifications, binding site
+classifications, and so on. It also presents a list of FCA-based software tools
+applied in biological domain and covers the challenges faced so far.
+",0.5286687612533569
+"Multiple instance learning for sequence data with across bag
+  dependencies","Manel Zoghlami, Sabeur Aridhi, Mondher Maddouri, Engelbert Mephu
+  Nguifo",cs.LG,"  In Multiple Instance Learning (MIL) problem for sequence data, the instances
+inside the bags are sequences. In some real world applications such as
+bioinformatics, comparing a random couple of sequences makes no sense. In fact,
+each instance may have structural and/or functional relations with instances of
+other bags. Thus, the classification task should take into account this across
+bag relation. In this work, we present two novel MIL approaches for sequence
+data classification named ABClass and ABSim. ABClass extracts motifs from
+related instances and use them to encode sequences. A discriminative classifier
+is then applied to compute a partial classification result for each set of
+related sequences. ABSim uses a similarity measure to discriminate the related
+instances and to compute a scores matrix. For both approaches, an aggregation
+method is applied in order to generate the final classification result. We
+applied both approaches to solve the problem of bacterial Ionizing Radiation
+Resistance prediction. The experimental results of the presented approaches are
+satisfactory.
+",0.5063267946243286
+Unsupervised Incremental Learning and Prediction of Music Signals,Ricard Marxer and Hendrik Purwins,cs.SD cs.IR cs.LG stat.ML,"  A system is presented that segments, clusters and predicts musical audio in
+an unsupervised manner, adjusting the number of (timbre) clusters
+instantaneously to the audio input. A sequence learning algorithm adapts its
+structure to a dynamically changing clustering tree. The flow of the system is
+as follows: 1) segmentation by onset detection, 2) timbre representation of
+each segment by Mel frequency cepstrum coefficients, 3) discretization by
+incremental clustering, yielding a tree of different sound classes (e.g.
+instruments) that can grow or shrink on the fly driven by the instantaneous
+sound events, resulting in a discrete symbol sequence, 4) extraction of
+statistical regularities of the symbol sequence, using hierarchical N-grams and
+the newly introduced conceptual Boltzmann machine, and 5) prediction of the
+next sound event in the sequence. The system's robustness is assessed with
+respect to complexity and noisiness of the signal. Clustering in isolation
+yields an adjusted Rand index (ARI) of 82.7% / 85.7% for data sets of singing
+voice and drums. Onset detection jointly with clustering achieve an ARI of
+81.3% / 76.3% and the prediction of the entire system yields an ARI of 27.2% /
+39.2%.
+",0.45085546374320984
+A Generalized Similarity U Test for Multivariate Analysis of Sequencing Data,Changshuai Wei and Qing Lu,stat.ME cs.AI cs.LG,"Sequencing-based studies are emerging as a major tool for genetic association studies of complex diseases. These studies pose great challenges to the traditional statistical methods (e.g., single-locus analyses based on regression methods) because of the high-dimensionality of data and the low frequency of genetic variants. In addition, there is a great interest in biology and epidemiology to identify genetic risk factors contributed to multiple disease phenotypes. The multiple phenotypes can often follow different distributions, which violates the assumptions of most current methods. In this paper, we propose a generalized similarity U test, referred to as GSU. GSU is a similarity-based test and can handle high-dimensional genotypes and phenotypes. We studied the theoretical properties of GSU, and provided the efficient p-value calculation for association test as well as the sample size and power calculation for the study design. Through simulation, we found that GSU had advantages over existing methods in terms of power and robustness to phenotype distributions. Finally, we used GSU to perform a multivariate analysis of sequencing data in the Dallas Heart Study and identified a joint association of 4 genes with 5 metabolic related phenotypes.",0.4439579248428345
+"Clustering, Coding, and the Concept of Similarity",L. Thorne McCarty,cs.LG,"  This paper develops a theory of clustering and coding which combines a
+geometric model with a probabilistic model in a principled way. The geometric
+model is a Riemannian manifold with a Riemannian metric, ${g}_{ij}({\bf x})$,
+which we interpret as a measure of dissimilarity. The probabilistic model
+consists of a stochastic process with an invariant probability measure which
+matches the density of the sample input data. The link between the two models
+is a potential function, $U({\bf x})$, and its gradient, $\nabla U({\bf x})$.
+We use the gradient to define the dissimilarity metric, which guarantees that
+our measure of dissimilarity will depend on the probability measure. Finally,
+we use the dissimilarity metric to define a coordinate system on the embedded
+Riemannian manifold, which gives us a low-dimensional encoding of our original
+data.
+",0.43989843130111694
+A weighted U statistic for association analysis considering genetic heterogeneity,"Changshuai Wei, Robert C. Elston and Qing Lu",stat.ME cs.AI cs.LG,"Converging evidence suggests that common complex diseases with the same or similar clinical manifestations could have different underlying genetic etiologies. While current research interests have shifted toward uncovering rare variants and structural variations predisposing to human diseases, the impact of heterogeneity in genetic studies of complex diseases has been largely overlooked. Most of the existing statistical methods assume the disease under investigation has a homogeneous genetic effect and could, therefore, have low power if the disease undergoes heterogeneous pathophysiological and etiological processes. In this paper, we propose a heterogeneity weighted U (HWU) method for association analyses considering genetic heterogeneity. HWU can be applied to various types of phenotypes (e.g., binary and continuous) and is computationally effcient for high- dimensional genetic data. Through simulations, we showed the advantage of HWU when the underlying genetic etiology of a disease was heterogeneous, as well as the robustness of HWU against different model assumptions (e.g., phenotype distributions). Using HWU, we conducted a genome-wide analysis of nicotine dependence from the Study of Addiction: Genetics and Environments (SAGE) dataset. The genome-wide analysis of nearly one million genetic markers took 7 hours, identifying heterogeneous effects of two new genes (i.e., CYP3A5 and IKBKB) on nicotine dependence.",0.42275142669677734
+Trees Assembling Mann Whitney Approach for Detecting Genome-wide Joint Association among Low Marginal Effect loci,"Changshuai Wei, Daniel J. Schaid, Qing Lu",q-bio.QM cs.AI cs.LG stat.CO stat.ML,"Common complex diseases are likely influenced by the interplay of hundreds, or even thousands, of genetic variants. Converging evidence shows that genetic variants with low marginal effects (LME) play an important role in disease development. Despite their potential significance, discovering LME genetic variants and assessing their joint association on high dimensional data (e.g., genome wide association studies) remain a great challenge. To facilitate joint association analysis among a large ensemble of LME genetic variants, we proposed a computationally efficient and powerful approach, which we call Trees Assembling Mann whitney (TAMW). Through simulation studies and an empirical data application, we found that TAMW outperformed multifactor dimensionality reduction (MDR) and the likelihood ratio based Mann whitney approach (LRMW) when the underlying complex disease involves multiple LME loci and their interactions. For instance, in a simulation with 20 interacting LME loci, TAMW attained a higher power (power=0.931) than both MDR (power=0.599) and LRMW (power=0.704). In an empirical study of 29 known Crohn's disease (CD) loci, TAMW also identified a stronger joint association with CD than those detected by MDR and LRMW. Finally, we applied TAMW to Wellcome Trust CD GWAS to conduct a genome wide analysis. The analysis of 459K single nucleotide polymorphisms was completed in 40 hours using parallel computing, and revealed a joint association predisposing to CD (p-value=2.763e-19). Further analysis of the newly discovered association suggested that 13 genes, such as ATG16L1 and LACC1, may play an important role in CD pathophysiological and etiological processes.",0.4175550639629364
+A Topological Approach to Spectral Clustering,Antonio Rieser,cs.LG stat.ML,"  We propose two related unsupervised clustering algorithms which, for input,
+take data assumed to be sampled from a uniform distribution supported on a
+metric space $X$, and output a clustering of the data based on the selection of
+a topological model for the connected components of $X$. Both algorithms work
+by selecting a graph on the samples from a natural one-parameter family of
+graphs, using a geometric criterion in the first case and an information
+theoretic criterion in the second. The estimated connected components of $X$
+are identified with the kernel of the associated graph Laplacian, which allows
+the algorithm to work without requiring the number of expected clusters or
+other auxiliary data as input.
+",0.41366225481033325
+Discriminative Embeddings of Latent Variable Models for Structured Data,"Hanjun Dai, Bo Dai, Le Song",cs.LG,"  Kernel classifiers and regressors designed for structured data, such as
+sequences, trees and graphs, have significantly advanced a number of
+interdisciplinary areas such as computational biology and drug design.
+Typically, kernels are designed beforehand for a data type which either exploit
+statistics of the structures or make use of probabilistic generative models,
+and then a discriminative classifier is learned based on the kernels via convex
+optimization. However, such an elegant two-stage approach also limited kernel
+methods from scaling up to millions of data points, and exploiting
+discriminative information to learn feature representations.
+  We propose, structure2vec, an effective and scalable approach for structured
+data representation based on the idea of embedding latent variable models into
+feature spaces, and learning such feature spaces using discriminative
+information. Interestingly, structure2vec extracts features by performing a
+sequence of function mappings in a way similar to graphical model inference
+procedures, such as mean field and belief propagation. In applications
+involving millions of data points, we showed that structure2vec runs 2 times
+faster, produces models which are $10,000$ times smaller, while at the same
+time achieving the state-of-the-art predictive performance.
+",0.37752723693847656
+Generating Explanations for Biomedical Queries,"Esra Erdem, Umut Oztok",cs.AI cs.LO,"  We introduce novel mathematical models and algorithms to generate (shortest
+or k different) explanations for biomedical queries, using answer set
+programming. We implement these algorithms and integrate them in BIOQUERY-ASP.
+We illustrate the usefulness of these methods with some complex biomedical
+queries related to drug discovery, over the biomedical knowledge resources
+PHARMGKB, DRUGBANK, BIOGRID, CTD, SIDER, DISEASE ONTOLOGY and ORPHADATA. To
+appear in Theory and Practice of Logic Programming (TPLP).
+",0.3745603561401367

@@ -1,0 +1,46 @@
+title,authors,categories,abstract,score
+Generating Explanations for Biomedical Queries,"Esra Erdem, Umut Oztok",cs.AI cs.LO,"  We introduce novel mathematical models and algorithms to generate (shortest
+or k different) explanations for biomedical queries, using answer set
+programming. We implement these algorithms and integrate them in BIOQUERY-ASP.
+We illustrate the usefulness of these methods with some complex biomedical
+queries related to drug discovery, over the biomedical knowledge resources
+PHARMGKB, DRUGBANK, BIOGRID, CTD, SIDER, DISEASE ONTOLOGY and ORPHADATA. To
+appear in Theory and Practice of Logic Programming (TPLP).
+",0.41950666904449463
+A Generalized Similarity U Test for Multivariate Analysis of Sequencing Data,Changshuai Wei and Qing Lu,stat.ME cs.AI cs.LG,"Sequencing-based studies are emerging as a major tool for genetic association studies of complex diseases. These studies pose great challenges to the traditional statistical methods (e.g., single-locus analyses based on regression methods) because of the high-dimensionality of data and the low frequency of genetic variants. In addition, there is a great interest in biology and epidemiology to identify genetic risk factors contributed to multiple disease phenotypes. The multiple phenotypes can often follow different distributions, which violates the assumptions of most current methods. In this paper, we propose a generalized similarity U test, referred to as GSU. GSU is a similarity-based test and can handle high-dimensional genotypes and phenotypes. We studied the theoretical properties of GSU, and provided the efficient p-value calculation for association test as well as the sample size and power calculation for the study design. Through simulation, we found that GSU had advantages over existing methods in terms of power and robustness to phenotype distributions. Finally, we used GSU to perform a multivariate analysis of sequencing data in the Dallas Heart Study and identified a joint association of 4 genes with 5 metabolic related phenotypes.",0.40074431896209717
+A weighted U statistic for association analysis considering genetic heterogeneity,"Changshuai Wei, Robert C. Elston and Qing Lu",stat.ME cs.AI cs.LG,"Converging evidence suggests that common complex diseases with the same or similar clinical manifestations could have different underlying genetic etiologies. While current research interests have shifted toward uncovering rare variants and structural variations predisposing to human diseases, the impact of heterogeneity in genetic studies of complex diseases has been largely overlooked. Most of the existing statistical methods assume the disease under investigation has a homogeneous genetic effect and could, therefore, have low power if the disease undergoes heterogeneous pathophysiological and etiological processes. In this paper, we propose a heterogeneity weighted U (HWU) method for association analyses considering genetic heterogeneity. HWU can be applied to various types of phenotypes (e.g., binary and continuous) and is computationally effcient for high- dimensional genetic data. Through simulations, we showed the advantage of HWU when the underlying genetic etiology of a disease was heterogeneous, as well as the robustness of HWU against different model assumptions (e.g., phenotype distributions). Using HWU, we conducted a genome-wide analysis of nicotine dependence from the Study of Addiction: Genetics and Environments (SAGE) dataset. The genome-wide analysis of nearly one million genetic markers took 7 hours, identifying heterogeneous effects of two new genes (i.e., CYP3A5 and IKBKB) on nicotine dependence.",0.3897354006767273
+"Multiple instance learning for sequence data with across bag
+  dependencies","Manel Zoghlami, Sabeur Aridhi, Mondher Maddouri, Engelbert Mephu
+  Nguifo",cs.LG,"  In Multiple Instance Learning (MIL) problem for sequence data, the instances
+inside the bags are sequences. In some real world applications such as
+bioinformatics, comparing a random couple of sequences makes no sense. In fact,
+each instance may have structural and/or functional relations with instances of
+other bags. Thus, the classification task should take into account this across
+bag relation. In this work, we present two novel MIL approaches for sequence
+data classification named ABClass and ABSim. ABClass extracts motifs from
+related instances and use them to encode sequences. A discriminative classifier
+is then applied to compute a partial classification result for each set of
+related sequences. ABSim uses a similarity measure to discriminate the related
+instances and to compute a scores matrix. For both approaches, an aggregation
+method is applied in order to generate the final classification result. We
+applied both approaches to solve the problem of bacterial Ionizing Radiation
+Resistance prediction. The experimental results of the presented approaches are
+satisfactory.
+",0.3875458240509033
+Protein-Ligand Scoring with Convolutional Neural Networks,"Matthew Ragoza (1), Joshua Hochuli (1), Elisa Idrobo (2), Jocelyn
+  Sunseri (1) and David Ryan Koes (1) ((1) University of Pittsburgh, (2) The
+  College of New Jersey)",stat.ML cs.LG q-bio.BM,"  Computational approaches to drug discovery can reduce the time and cost
+associated with experimental assays and enable the screening of novel
+chemotypes. Structure-based drug design methods rely on scoring functions to
+rank and predict binding affinities and poses. The ever-expanding amount of
+protein-ligand binding and structural data enables the use of deep machine
+learning techniques for protein-ligand scoring.
+  We describe convolutional neural network (CNN) scoring functions that take as
+input a comprehensive 3D representation of a protein-ligand interaction. A CNN
+scoring function automatically learns the key features of protein-ligand
+interactions that correlate with binding. We train and optimize our CNN scoring
+functions to discriminate between correct and incorrect binding poses and known
+binders and non-binders. We find that our CNN scoring function outperforms the
+AutoDock Vina scoring function when ranking poses both for pose prediction and
+virtual screening.
+",0.3627532124519348

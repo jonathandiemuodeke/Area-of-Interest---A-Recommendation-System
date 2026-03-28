@@ -1,0 +1,82 @@
+title,authors,categories,abstract,score
+Graph Summarization Methods and Applications: A Survey,"Yike Liu, Tara Safavi, Abhilash Dighe, Danai Koutra",cs.IR cs.AI cs.DB cs.SI,"  While advances in computing resources have made processing enormous amounts
+of data possible, human ability to identify patterns in such data has not
+scaled accordingly. Efficient computational methods for condensing and
+simplifying data are thus becoming vital for extracting actionable insights. In
+particular, while data summarization techniques have been studied extensively,
+only recently has summarizing interconnected data, or graphs, become popular.
+This survey is a structured, comprehensive overview of the state-of-the-art
+methods for summarizing graph data. We first broach the motivation behind, and
+the challenges of, graph summarization. We then categorize summarization
+approaches by the type of graphs taken as input and further organize each
+category by core methodology. Finally, we discuss applications of summarization
+on real-world graphs and conclude by describing some open problems in the
+field.
+",0.4934273362159729
+Integer-Programming Ensemble of Temporal-Relations Classifiers,"Catherine Kerr, Terri Hoare, Paula Carroll, Jakub Marecek",cs.CL cs.LG math.OC,"  The extraction and understanding of temporal events and their relations are
+major challenges in natural language processing. Processing text on a
+sentence-by-sentence or expression-by-expression basis often fails, in part due
+to the challenge of capturing the global consistency of the text. We present an
+ensemble method, which reconciles the outputs of multiple classifiers of
+temporal expressions across the text using integer programming. Computational
+experiments show that the ensemble improves upon the best individual results
+from two recent challenges, SemEval-2013 TempEval-3 (Temporal Annotation) and
+SemEval-2016 Task 12 (Clinical TempEval).
+",0.4639365077018738
+A Probabilistic Generative Grammar for Semantic Parsing,Abulhair Saparov,cs.CL cs.LG stat.ML,"  Domain-general semantic parsing is a long-standing goal in natural language
+processing, where the semantic parser is capable of robustly parsing sentences
+from domains outside of which it was trained. Current approaches largely rely
+on additional supervision from new domains in order to generalize to those
+domains. We present a generative model of natural language utterances and
+logical forms and demonstrate its application to semantic parsing. Our approach
+relies on domain-independent supervision to generalize to new domains. We
+derive and implement efficient algorithms for training, parsing, and sentence
+generation. The work relies on a novel application of hierarchical Dirichlet
+processes (HDPs) for structured prediction, which we also present in this
+manuscript.
+  This manuscript is an excerpt of chapter 4 from the Ph.D. thesis of Saparov
+(2022), where the model plays a central role in a larger natural language
+understanding system.
+  This manuscript provides a new simplified and more complete presentation of
+the work first introduced in Saparov, Saraswat, and Mitchell (2017). The
+description and proofs of correctness of the training algorithm, parsing
+algorithm, and sentence generation algorithm are much simplified in this new
+presentation. We also describe the novel application of hierarchical Dirichlet
+processes for structured prediction. In addition, we extend the earlier work
+with a new model of word morphology, which utilizes the comprehensive
+morphological data from Wiktionary.
+",0.4522831439971924
+"Integrated Sequence Tagging for Medieval Latin Using Deep Representation
+  Learning","Mike Kestemont, Jeroen De Gussem",cs.CL cs.LG stat.ML,"  In this paper we consider two sequence tagging tasks for medieval Latin:
+part-of-speech tagging and lemmatization. These are both basic, yet
+foundational preprocessing steps in applications such as text re-use detection.
+Nevertheless, they are generally complicated by the considerable orthographic
+variation which is typical of medieval Latin. In Digital Classics, these tasks
+are traditionally solved in a (i) cascaded and (ii) lexicon-dependent fashion.
+For example, a lexicon is used to generate all the potential lemma-tag pairs
+for a token, and next, a context-aware PoS-tagger is used to select the most
+appropriate tag-lemma pair. Apart from the problems with out-of-lexicon items,
+error percolation is a major downside of such approaches. In this paper we
+explore the possibility to elegantly solve these tasks using a single,
+integrated approach. For this, we make use of a layered neural network
+architecture from the field of deep representation learning.
+",0.4038253128528595
+Enhanced Twitter Sentiment Classification Using Contextual Information,"Soroush Vosoughi, Helen Zhou, Deb Roy",cs.SI cs.AI cs.CL cs.IR,"  The rise in popularity and ubiquity of Twitter has made sentiment analysis of
+tweets an important and well-covered area of research. However, the 140
+character limit imposed on tweets makes it hard to use standard linguistic
+methods for sentiment classification. On the other hand, what tweets lack in
+structure they make up with sheer volume and rich metadata. This metadata
+includes geolocation, temporal and author information. We hypothesize that
+sentiment is dependent on all these contextual factors. Different locations,
+times and authors have different emotional valences. In this paper, we explored
+this hypothesis by utilizing distant supervision to collect millions of
+labelled tweets from different locations, times and authors. We used this data
+to analyse the variation of tweet sentiments across different authors, times
+and locations. Once we explored and understood the relationship between these
+variables and sentiment, we used a Bayesian approach to combine these variables
+with more standard linguistic features such as n-grams to create a Twitter
+sentiment classifier. This combined classifier outperforms the purely
+linguistic classifier, showing that integrating the rich contextual information
+available on Twitter into sentiment classification is a promising direction of
+research.
+",0.39744865894317627

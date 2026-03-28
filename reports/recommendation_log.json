@@ -1,0 +1,840 @@
+[
+  {
+    "timestamp_utc": "2025-12-07T11:36:08.757920Z",
+    "user_id": null,
+    "queries": [
+      "Bio Diversity",
+      "bioinformatics genomic analysis"
+    ],
+    "top_n": 5,
+    "preset": "Bio",
+    "num_recommendations": 5,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20251207T113601Z.csv",
+    "img_path": "tmp\\sim_bar_1765107366.png",
+    "recs_summary": [
+      {
+        "title": "Multiple instance learning for sequence data with across bag\n  dependencies",
+        "score": 0.478569358587265,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "A Generalized Similarity U Test for Multivariate Analysis of Sequencing Data",
+        "score": 0.4651622772216797,
+        "categories": "stat.ME cs.AI cs.LG"
+      },
+      {
+        "title": "Trees Assembling Mann Whitney Approach for Detecting Genome-wide Joint Association among Low Marginal Effect loci",
+        "score": 0.45283788442611694,
+        "categories": "q-bio.QM cs.AI cs.LG stat.CO stat.ML"
+      },
+      {
+        "title": "Formal Concept Analysis for Knowledge Discovery from Biological Data",
+        "score": 0.4461073577404022,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      },
+      {
+        "title": "A weighted U statistic for association analysis considering genetic heterogeneity",
+        "score": 0.4402017295360565,
+        "categories": "stat.ME cs.AI cs.LG"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2025-12-07T11:37:55.377179Z",
+    "user_id": null,
+    "queries": [
+      "abstractuve text summarization using pegasus",
+      "natural language processing scientific papers"
+    ],
+    "top_n": 5,
+    "preset": "NLP",
+    "num_recommendations": 5,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20251207T113753Z.csv",
+    "img_path": "tmp\\sim_bar_1765107474.png",
+    "recs_summary": [
+      {
+        "title": "Graph Summarization Methods and Applications: A Survey",
+        "score": 0.4934273362159729,
+        "categories": "cs.IR cs.AI cs.DB cs.SI"
+      },
+      {
+        "title": "Integer-Programming Ensemble of Temporal-Relations Classifiers",
+        "score": 0.4639365077018738,
+        "categories": "cs.CL cs.LG math.OC"
+      },
+      {
+        "title": "A Probabilistic Generative Grammar for Semantic Parsing",
+        "score": 0.4522831439971924,
+        "categories": "cs.CL cs.LG stat.ML"
+      },
+      {
+        "title": "Integrated Sequence Tagging for Medieval Latin Using Deep Representation\n  Learning",
+        "score": 0.4038253128528595,
+        "categories": "cs.CL cs.LG stat.ML"
+      },
+      {
+        "title": "Enhanced Twitter Sentiment Classification Using Contextual Information",
+        "score": 0.39744865894317627,
+        "categories": "cs.SI cs.AI cs.CL cs.IR"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-20T21:32:57.023123Z",
+    "user_id": null,
+    "queries": [
+      "artificial intelligence",
+      "natural language processing scientific papers"
+    ],
+    "top_n": 5,
+    "preset": "NLP",
+    "num_recommendations": 5,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260120T213256Z.csv",
+    "img_path": "tmp\\sim_bar_1768944776.png",
+    "recs_summary": [
+      {
+        "title": "Is Intelligence Artificial?",
+        "score": 0.46917301416397095,
+        "categories": "cs.AI"
+      },
+      {
+        "title": "An Application of Answer Set Programming to the Field of Second Language\n  Acquisition",
+        "score": 0.4504879415035248,
+        "categories": "cs.AI"
+      },
+      {
+        "title": "The Latent Relation Mapping Engine: Algorithm and Experiments",
+        "score": 0.4456586241722107,
+        "categories": "cs.CL cs.AI cs.LG"
+      },
+      {
+        "title": "Integer-Programming Ensemble of Temporal-Relations Classifiers",
+        "score": 0.43849560618400574,
+        "categories": "cs.CL cs.LG math.OC"
+      },
+      {
+        "title": "Optimizing Text Quantifiers for Multivariate Loss Functions",
+        "score": 0.4306955933570862,
+        "categories": "cs.LG cs.IR"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T18:46:12.128504Z",
+    "user_id": null,
+    "queries": [
+      "clustering",
+      "natural language processing scientific papers"
+    ],
+    "top_n": 5,
+    "preset": "NLP",
+    "num_recommendations": 5,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T184611Z.csv",
+    "img_path": "tmp\\sim_bar_1769539571.png",
+    "recs_summary": [
+      {
+        "title": "Formal Concept Analysis for Knowledge Discovery from Biological Data",
+        "score": 0.4328766465187073,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      },
+      {
+        "title": "A Topological Approach to Spectral Clustering",
+        "score": 0.4255985617637634,
+        "categories": "cs.LG stat.ML"
+      },
+      {
+        "title": "Predicting the future relevance of research institutions - The winning\n  solution of the KDD Cup 2016",
+        "score": 0.41681748628616333,
+        "categories": "cs.LG cs.DL cs.SI physics.soc-ph"
+      },
+      {
+        "title": "Optimizing Text Quantifiers for Multivariate Loss Functions",
+        "score": 0.413682222366333,
+        "categories": "cs.LG cs.IR"
+      },
+      {
+        "title": "Integer-Programming Ensemble of Temporal-Relations Classifiers",
+        "score": 0.4122154712677002,
+        "categories": "cs.CL cs.LG math.OC"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T18:48:27.111870Z",
+    "user_id": null,
+    "queries": [
+      "clustering",
+      "natural language processing scientific papers"
+    ],
+    "top_n": 10,
+    "preset": "NLP",
+    "num_recommendations": 10,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T184826Z.csv",
+    "img_path": "tmp\\sim_bar_1769539706.png",
+    "recs_summary": [
+      {
+        "title": "Formal Concept Analysis for Knowledge Discovery from Biological Data",
+        "score": 0.4328766465187073,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      },
+      {
+        "title": "A Topological Approach to Spectral Clustering",
+        "score": 0.4255985617637634,
+        "categories": "cs.LG stat.ML"
+      },
+      {
+        "title": "Predicting the future relevance of research institutions - The winning\n  solution of the KDD Cup 2016",
+        "score": 0.41681748628616333,
+        "categories": "cs.LG cs.DL cs.SI physics.soc-ph"
+      },
+      {
+        "title": "Optimizing Text Quantifiers for Multivariate Loss Functions",
+        "score": 0.413682222366333,
+        "categories": "cs.LG cs.IR"
+      },
+      {
+        "title": "Integer-Programming Ensemble of Temporal-Relations Classifiers",
+        "score": 0.4122154712677002,
+        "categories": "cs.CL cs.LG math.OC"
+      },
+      {
+        "title": "Clustering, Coding, and the Concept of Similarity",
+        "score": 0.4121166467666626,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "Generation of a Supervised Classification Algorithm for Time-Series\n  Variable Stars with an Application to the LINEAR Dataset",
+        "score": 0.4102048873901367,
+        "categories": "astro-ph.IM cs.LG"
+      },
+      {
+        "title": "Graph Summarization Methods and Applications: A Survey",
+        "score": 0.4066888391971588,
+        "categories": "cs.IR cs.AI cs.DB cs.SI"
+      },
+      {
+        "title": "Multiple instance learning for sequence data with across bag\n  dependencies",
+        "score": 0.38461244106292725,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "A Brain-like Cognitive Process with Shared Methods",
+        "score": 0.383563756942749,
+        "categories": "cs.AI"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T18:48:50.414069Z",
+    "user_id": null,
+    "queries": [
+      "clustering",
+      "computer vision medical imaging"
+    ],
+    "top_n": 10,
+    "preset": "CV",
+    "num_recommendations": 10,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T184850Z.csv",
+    "img_path": "tmp\\sim_bar_1769539730.png",
+    "recs_summary": [
+      {
+        "title": "A Critical Connectivity Radius for Segmenting Randomly-Generated, High\n  Dimensional Data Points",
+        "score": 0.4350737929344177,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "Clustering, Coding, and the Concept of Similarity",
+        "score": 0.4176781475543976,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "A Topological Approach to Spectral Clustering",
+        "score": 0.38869714736938477,
+        "categories": "cs.LG stat.ML"
+      },
+      {
+        "title": "Distributed Clustering and Learning Over Networks",
+        "score": 0.37254831194877625,
+        "categories": "math.OC cs.LG cs.MA cs.SY stat.ML"
+      },
+      {
+        "title": "Learning Features and their Transformations by Spatial and Temporal\n  Spherical Clustering",
+        "score": 0.36709868907928467,
+        "categories": "cs.NE cs.AI cs.CV cs.LG q-bio.NC"
+      },
+      {
+        "title": "Dimension Reduction with Non-degrading Generalization",
+        "score": 0.35986924171447754,
+        "categories": "cs.LG cs.NE"
+      },
+      {
+        "title": "Multiple Instance Learning: A Survey of Problem Characteristics and\n  Applications",
+        "score": 0.35654598474502563,
+        "categories": "cs.CV cs.AI cs.IR"
+      },
+      {
+        "title": "Metrics for Multivariate Dictionaries",
+        "score": 0.3474479615688324,
+        "categories": "cs.LG stat.ML"
+      },
+      {
+        "title": "Generation of a Supervised Classification Algorithm for Time-Series\n  Variable Stars with an Application to the LINEAR Dataset",
+        "score": 0.34714004397392273,
+        "categories": "astro-ph.IM cs.LG"
+      },
+      {
+        "title": "Learning image transformations without training examples",
+        "score": 0.346383273601532,
+        "categories": "cs.LG cs.CV"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T18:49:03.114786Z",
+    "user_id": null,
+    "queries": [
+      "clustering",
+      "bioinformatics genomic analysis"
+    ],
+    "top_n": 10,
+    "preset": "Bio",
+    "num_recommendations": 10,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T184902Z.csv",
+    "img_path": "tmp\\sim_bar_1769539742.png",
+    "recs_summary": [
+      {
+        "title": "Formal Concept Analysis for Knowledge Discovery from Biological Data",
+        "score": 0.5286687612533569,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      },
+      {
+        "title": "Multiple instance learning for sequence data with across bag\n  dependencies",
+        "score": 0.5063267946243286,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "Unsupervised Incremental Learning and Prediction of Music Signals",
+        "score": 0.45085546374320984,
+        "categories": "cs.SD cs.IR cs.LG stat.ML"
+      },
+      {
+        "title": "A Generalized Similarity U Test for Multivariate Analysis of Sequencing Data",
+        "score": 0.4439579248428345,
+        "categories": "stat.ME cs.AI cs.LG"
+      },
+      {
+        "title": "Clustering, Coding, and the Concept of Similarity",
+        "score": 0.43989843130111694,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "A weighted U statistic for association analysis considering genetic heterogeneity",
+        "score": 0.42275142669677734,
+        "categories": "stat.ME cs.AI cs.LG"
+      },
+      {
+        "title": "Trees Assembling Mann Whitney Approach for Detecting Genome-wide Joint Association among Low Marginal Effect loci",
+        "score": 0.4175550639629364,
+        "categories": "q-bio.QM cs.AI cs.LG stat.CO stat.ML"
+      },
+      {
+        "title": "A Topological Approach to Spectral Clustering",
+        "score": 0.41366225481033325,
+        "categories": "cs.LG stat.ML"
+      },
+      {
+        "title": "Discriminative Embeddings of Latent Variable Models for Structured Data",
+        "score": 0.37752723693847656,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "Generating Explanations for Biomedical Queries",
+        "score": 0.3745603561401367,
+        "categories": "cs.AI cs.LO"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T18:49:28.195934Z",
+    "user_id": null,
+    "queries": [
+      "hadoop",
+      "bioinformatics genomic analysis"
+    ],
+    "top_n": 10,
+    "preset": "Bio",
+    "num_recommendations": 10,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T184927Z.csv",
+    "img_path": "tmp\\sim_bar_1769539768.png",
+    "recs_summary": [
+      {
+        "title": "A Weighted U Statistic for Genetic Association Analyses of Sequencing Data",
+        "score": 0.399644136428833,
+        "categories": "stat.ME cs.AI cs.LG q-bio.QM"
+      },
+      {
+        "title": "Trees Assembling Mann Whitney Approach for Detecting Genome-wide Joint Association among Low Marginal Effect loci",
+        "score": 0.3939202129840851,
+        "categories": "q-bio.QM cs.AI cs.LG stat.CO stat.ML"
+      },
+      {
+        "title": "Multiple instance learning for sequence data with across bag\n  dependencies",
+        "score": 0.36839282512664795,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "A Generalized Similarity U Test for Multivariate Analysis of Sequencing Data",
+        "score": 0.368379145860672,
+        "categories": "stat.ME cs.AI cs.LG"
+      },
+      {
+        "title": "Sequence Graph Transform (SGT): A Feature Embedding Function for\n  Sequence Data Mining",
+        "score": 0.36731070280075073,
+        "categories": "stat.ML cs.LG"
+      },
+      {
+        "title": "LeoTask: a fast, flexible and reliable framework for computational\n  research",
+        "score": 0.36317509412765503,
+        "categories": "cs.SE cs.AI cs.DC cs.PL"
+      },
+      {
+        "title": "Formal Concept Analysis for Knowledge Discovery from Biological Data",
+        "score": 0.36050549149513245,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      },
+      {
+        "title": "Contextualizing Geometric Data Analysis and Related Data Analytics: A\n  Virtual Microscope for Big Data Analytics",
+        "score": 0.350614070892334,
+        "categories": "cs.AI cs.CY"
+      },
+      {
+        "title": "A weighted U statistic for association analysis considering genetic heterogeneity",
+        "score": 0.3464622497558594,
+        "categories": "stat.ME cs.AI cs.LG"
+      },
+      {
+        "title": "Analysis of Microarray Data using Artificial Intelligence Based\n  Techniques",
+        "score": 0.3409610390663147,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T18:53:27.858420Z",
+    "user_id": null,
+    "queries": [
+      "Artificial intelligence and adolescence",
+      "graph neural networks drug discovery"
+    ],
+    "top_n": 10,
+    "preset": "AI",
+    "num_recommendations": 10,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T185327Z.csv",
+    "img_path": "tmp\\sim_bar_1769540007.png",
+    "recs_summary": [
+      {
+        "title": "Protein-Ligand Scoring with Convolutional Neural Networks",
+        "score": 0.43668317794799805,
+        "categories": "stat.ML cs.LG q-bio.BM"
+      },
+      {
+        "title": "Discovering containment: from infants to machines",
+        "score": 0.4022843837738037,
+        "categories": "q-bio.NC cs.CV cs.LG"
+      },
+      {
+        "title": "Learning with hidden variables",
+        "score": 0.37719887495040894,
+        "categories": "q-bio.NC cond-mat.dis-nn cs.LG cs.NE stat.ML"
+      },
+      {
+        "title": "Discriminative Embeddings of Latent Variable Models for Structured Data",
+        "score": 0.3642086088657379,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "A Discovery Algorithm for Directed Cyclic Graphs",
+        "score": 0.3627728819847107,
+        "categories": "cs.AI"
+      },
+      {
+        "title": "A Supervised Goal Directed Algorithm in Economical Choice Behaviour: An\n  Actor-Critic Approach",
+        "score": 0.3490239977836609,
+        "categories": "cs.GT cs.AI cs.LG"
+      },
+      {
+        "title": "Superintelligence cannot be contained: Lessons from Computability Theory",
+        "score": 0.3357146382331848,
+        "categories": "cs.CY cs.AI"
+      },
+      {
+        "title": "An electronic-game framework for evaluating coevolutionary algorithms",
+        "score": 0.333176851272583,
+        "categories": "cs.NE cs.AI"
+      },
+      {
+        "title": "Symbol Emergence in Robotics: A Survey",
+        "score": 0.3325139880180359,
+        "categories": "cs.AI cs.CL cs.CV cs.RO"
+      },
+      {
+        "title": "Fast Kronecker product kernel methods via generalized vec trick",
+        "score": 0.33009493350982666,
+        "categories": "stat.ML cs.LG"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T18:54:20.851254Z",
+    "user_id": null,
+    "queries": [
+      "Artificial intelligence and academic performamce",
+      "graph neural networks drug discovery"
+    ],
+    "top_n": 10,
+    "preset": "AI",
+    "num_recommendations": 10,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T185420Z.csv",
+    "img_path": "tmp\\sim_bar_1769540060.png",
+    "recs_summary": [
+      {
+        "title": "Predicting the future relevance of research institutions - The winning\n  solution of the KDD Cup 2016",
+        "score": 0.44476211071014404,
+        "categories": "cs.LG cs.DL cs.SI physics.soc-ph"
+      },
+      {
+        "title": "Protein-Ligand Scoring with Convolutional Neural Networks",
+        "score": 0.405634343624115,
+        "categories": "stat.ML cs.LG q-bio.BM"
+      },
+      {
+        "title": "Generating Explanations for Biomedical Queries",
+        "score": 0.3902955949306488,
+        "categories": "cs.AI cs.LO"
+      },
+      {
+        "title": "Formal Concept Analysis for Knowledge Discovery from Biological Data",
+        "score": 0.3788605332374573,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      },
+      {
+        "title": "Analysis of Microarray Data using Artificial Intelligence Based\n  Techniques",
+        "score": 0.3752354383468628,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      },
+      {
+        "title": "Discriminative Embeddings of Latent Variable Models for Structured Data",
+        "score": 0.35086876153945923,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "The Fractal Dimension of SAT Formulas",
+        "score": 0.3323386311531067,
+        "categories": "cs.AI"
+      },
+      {
+        "title": "Learning with hidden variables",
+        "score": 0.33159181475639343,
+        "categories": "q-bio.NC cond-mat.dis-nn cs.LG cs.NE stat.ML"
+      },
+      {
+        "title": "LeoTask: a fast, flexible and reliable framework for computational\n  research",
+        "score": 0.3297000527381897,
+        "categories": "cs.SE cs.AI cs.DC cs.PL"
+      },
+      {
+        "title": "Discovering containment: from infants to machines",
+        "score": 0.3241950273513794,
+        "categories": "q-bio.NC cs.CV cs.LG"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T18:54:33.163159Z",
+    "user_id": null,
+    "queries": [
+      "Artificial intelligence and academic performance",
+      "graph neural networks drug discovery"
+    ],
+    "top_n": 10,
+    "preset": "AI",
+    "num_recommendations": 10,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T185432Z.csv",
+    "img_path": "tmp\\sim_bar_1769540072.png",
+    "recs_summary": [
+      {
+        "title": "Predicting the future relevance of research institutions - The winning\n  solution of the KDD Cup 2016",
+        "score": 0.44706881046295166,
+        "categories": "cs.LG cs.DL cs.SI physics.soc-ph"
+      },
+      {
+        "title": "Protein-Ligand Scoring with Convolutional Neural Networks",
+        "score": 0.4194890856742859,
+        "categories": "stat.ML cs.LG q-bio.BM"
+      },
+      {
+        "title": "Analysis of Microarray Data using Artificial Intelligence Based\n  Techniques",
+        "score": 0.3762303590774536,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      },
+      {
+        "title": "Discriminative Embeddings of Latent Variable Models for Structured Data",
+        "score": 0.3522570729255676,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "The Fractal Dimension of SAT Formulas",
+        "score": 0.343801349401474,
+        "categories": "cs.AI"
+      },
+      {
+        "title": "Generating Explanations for Biomedical Queries",
+        "score": 0.3369855284690857,
+        "categories": "cs.AI cs.LO"
+      },
+      {
+        "title": "Formal Concept Analysis for Knowledge Discovery from Biological Data",
+        "score": 0.33360275626182556,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      },
+      {
+        "title": "Superintelligence cannot be contained: Lessons from Computability Theory",
+        "score": 0.319620281457901,
+        "categories": "cs.CY cs.AI"
+      },
+      {
+        "title": "Discovering containment: from infants to machines",
+        "score": 0.31657350063323975,
+        "categories": "q-bio.NC cs.CV cs.LG"
+      },
+      {
+        "title": "Fast Kronecker product kernel methods via generalized vec trick",
+        "score": 0.3137468099594116,
+        "categories": "stat.ML cs.LG"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T18:55:03.846776Z",
+    "user_id": null,
+    "queries": [
+      "Artificial intelligence and academic performance",
+      "natural language processing scientific papers"
+    ],
+    "top_n": 10,
+    "preset": "NLP",
+    "num_recommendations": 10,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T185503Z.csv",
+    "img_path": "tmp\\sim_bar_1769540103.png",
+    "recs_summary": [
+      {
+        "title": "Predicting the future relevance of research institutions - The winning\n  solution of the KDD Cup 2016",
+        "score": 0.45695894956588745,
+        "categories": "cs.LG cs.DL cs.SI physics.soc-ph"
+      },
+      {
+        "title": "Is Intelligence Artificial?",
+        "score": 0.4185997545719147,
+        "categories": "cs.AI"
+      },
+      {
+        "title": "Integer-Programming Ensemble of Temporal-Relations Classifiers",
+        "score": 0.41099995374679565,
+        "categories": "cs.CL cs.LG math.OC"
+      },
+      {
+        "title": "The Latent Relation Mapping Engine: Algorithm and Experiments",
+        "score": 0.39821934700012207,
+        "categories": "cs.CL cs.AI cs.LG"
+      },
+      {
+        "title": "An Application of Answer Set Programming to the Field of Second Language\n  Acquisition",
+        "score": 0.3904139995574951,
+        "categories": "cs.AI"
+      },
+      {
+        "title": "Introduzione all'Intelligenza Artificiale",
+        "score": 0.37824830412864685,
+        "categories": "cs.AI"
+      },
+      {
+        "title": "Utility-Theoretic Ranking for Semi-Automated Text Classification",
+        "score": 0.3679831027984619,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "Optimizing Text Quantifiers for Multivariate Loss Functions",
+        "score": 0.3674941956996918,
+        "categories": "cs.LG cs.IR"
+      },
+      {
+        "title": "On the Effects of Low-Quality Training Data on Information Extraction\n  from Clinical Reports",
+        "score": 0.36619359254837036,
+        "categories": "cs.LG cs.CL cs.IR"
+      },
+      {
+        "title": "Superintelligence cannot be contained: Lessons from Computability Theory",
+        "score": 0.3546289801597595,
+        "categories": "cs.CY cs.AI"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T19:42:29.597843Z",
+    "user_id": null,
+    "queries": [
+      "artificial intelligence and drug"
+    ],
+    "top_n": 5,
+    "preset": "None",
+    "num_recommendations": 5,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T194229Z.csv",
+    "img_path": "tmp\\sim_bar_1769542949.png",
+    "recs_summary": [
+      {
+        "title": "Generating Explanations for Biomedical Queries",
+        "score": 0.41439270973205566,
+        "categories": "cs.AI cs.LO"
+      },
+      {
+        "title": "Protein-Ligand Scoring with Convolutional Neural Networks",
+        "score": 0.4109950661659241,
+        "categories": "stat.ML cs.LG q-bio.BM"
+      },
+      {
+        "title": "Superintelligence cannot be contained: Lessons from Computability Theory",
+        "score": 0.3784365952014923,
+        "categories": "cs.CY cs.AI"
+      },
+      {
+        "title": "Is Intelligence Artificial?",
+        "score": 0.3780550956726074,
+        "categories": "cs.AI"
+      },
+      {
+        "title": "Analysis of Microarray Data using Artificial Intelligence Based\n  Techniques",
+        "score": 0.35427576303482056,
+        "categories": "cs.AI cs.CE q-bio.GN"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T19:42:52.093778Z",
+    "user_id": null,
+    "queries": [
+      "drug"
+    ],
+    "top_n": 5,
+    "preset": "None",
+    "num_recommendations": 5,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T194251Z.csv",
+    "img_path": "tmp\\sim_bar_1769542971.png",
+    "recs_summary": [
+      {
+        "title": "Protein-Ligand Scoring with Convolutional Neural Networks",
+        "score": 0.2542312741279602,
+        "categories": "stat.ML cs.LG q-bio.BM"
+      },
+      {
+        "title": "Generating Explanations for Biomedical Queries",
+        "score": 0.23523736000061035,
+        "categories": "cs.AI cs.LO"
+      },
+      {
+        "title": "Discriminative Embeddings of Latent Variable Models for Structured Data",
+        "score": 0.18001508712768555,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "Transferring Knowledge from Text to Predict Disease Onset",
+        "score": 0.1594952940940857,
+        "categories": "cs.LG cs.CL"
+      },
+      {
+        "title": "Using temporal abduction for biosignal interpretation: A case study on\n  QRS detection",
+        "score": 0.14592745900154114,
+        "categories": "cs.AI"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T19:43:37.864104Z",
+    "user_id": null,
+    "queries": [
+      "drug",
+      "bioinformatics genomic analysis"
+    ],
+    "top_n": 5,
+    "preset": "Bio",
+    "num_recommendations": 5,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T194337Z.csv",
+    "img_path": "tmp\\sim_bar_1769543017.png",
+    "recs_summary": [
+      {
+        "title": "Generating Explanations for Biomedical Queries",
+        "score": 0.41950666904449463,
+        "categories": "cs.AI cs.LO"
+      },
+      {
+        "title": "A Generalized Similarity U Test for Multivariate Analysis of Sequencing Data",
+        "score": 0.40074431896209717,
+        "categories": "stat.ME cs.AI cs.LG"
+      },
+      {
+        "title": "A weighted U statistic for association analysis considering genetic heterogeneity",
+        "score": 0.3897354006767273,
+        "categories": "stat.ME cs.AI cs.LG"
+      },
+      {
+        "title": "Multiple instance learning for sequence data with across bag\n  dependencies",
+        "score": 0.3875458240509033,
+        "categories": "cs.LG"
+      },
+      {
+        "title": "Protein-Ligand Scoring with Convolutional Neural Networks",
+        "score": 0.3627532124519348,
+        "categories": "stat.ML cs.LG q-bio.BM"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-01-27T19:44:08.365636Z",
+    "user_id": null,
+    "queries": [
+      "transformers",
+      "natural language processing scientific papers"
+    ],
+    "top_n": 5,
+    "preset": "NLP",
+    "num_recommendations": 5,
+    "csv_path": "reports\\recommendations_csv\\recommendation_20260127T194408Z.csv",
+    "img_path": "tmp\\sim_bar_1769543048.png",
+    "recs_summary": [
+      {
+        "title": "A Probabilistic Generative Grammar for Semantic Parsing",
+        "score": 0.37261083722114563,
+        "categories": "cs.CL cs.LG stat.ML"
+      },
+      {
+        "title": "Integer-Programming Ensemble of Temporal-Relations Classifiers",
+        "score": 0.3449561595916748,
+        "categories": "cs.CL cs.LG math.OC"
+      },
+      {
+        "title": "The Latent Relation Mapping Engine: Algorithm and Experiments",
+        "score": 0.3296215534210205,
+        "categories": "cs.CL cs.AI cs.LG"
+      },
+      {
+        "title": "Transferring Knowledge from Text to Predict Disease Onset",
+        "score": 0.32132381200790405,
+        "categories": "cs.LG cs.CL"
+      },
+      {
+        "title": "Integrated Sequence Tagging for Medieval Latin Using Deep Representation\n  Learning",
+        "score": 0.3208189606666565,
+        "categories": "cs.CL cs.LG stat.ML"
+      }
+    ]
+  }
+]
